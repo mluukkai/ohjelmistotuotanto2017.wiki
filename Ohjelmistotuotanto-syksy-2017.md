@@ -2,7 +2,7 @@ Kurssilla käsitellään ohjelmistotuotantoprojektien hallinnan, työvaiheiden j
 
 Kurssi sisältää:
 * luentoja 4 tuntia viikossa
-* viikottaiset harjoitustehtävät (keskimäärin 5-6h/vk)
+* viikottaiset harjoitustehtävät (keskimäärin 5-7h/vk)
 * miniprojektin (4h/vk, neljä viimeistä viikkoa kurssista)
 
 Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin aikaa mikäli haluat tehdä kaikki harjoitustehtävät!
