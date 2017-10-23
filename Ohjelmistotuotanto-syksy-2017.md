@@ -15,7 +15,7 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
   *  **Huom:** kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä ja tälläisten kommenttien esittäjät poistetaan kanavalta
 
 ## Linkkejä
-* luentokalvot [1](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento1.pdf?raw=true) 
+* luentokalvot [1](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento1.pdf?raw=true) [2](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento2.pdf?raw=true) 
 * laskarit: [1](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/laskarit/1.md) 
 
 * tehtävien palautus [http://ohtustats2017.herokuapp.com/](http://ohtustats-syksy2017.herokuapp.com/)
