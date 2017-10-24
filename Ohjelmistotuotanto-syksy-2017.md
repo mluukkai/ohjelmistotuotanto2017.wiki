@@ -140,7 +140,7 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 
 ## Viikko 3
 
-**ei luentoja**
+__**ei luentoja**__
 
 ### laskarit 3
 
