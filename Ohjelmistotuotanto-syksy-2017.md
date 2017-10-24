@@ -2,8 +2,9 @@ Kurssilla käsitellään ohjelmistotuotantoprojektien hallinnan, työvaiheiden j
 
 Kurssi sisältää:
 * luentoja 2-6 tuntia viikossa, katso aikataulu alempaa
-* viikottaiset harjoitustehtävät (keskimäärin 5-7h/vk)
-* miniprojektin (6h/vk, kolme viimeistä viikkoa kurssista)
+* viikottaiset harjoitustehtävät (varaa laskareihin aikaa keskimäärin 4-8h/vk)
+  * ensimmäiset kolmet laskarit sisältävät enemmän tehtäviä kuin tekemistä kuin kurssin loppupään laskarit
+* miniprojektin (varaa aikaa 6h/viikossa, neljä viimeistä viikkoa kurssista)
 
 Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin aikaa mikäli haluat tehdä kaikki harjoitustehtävät!
 
