@@ -1,9 +1,9 @@
 Kurssilla käsitellään ohjelmistotuotantoprojektien hallinnan, työvaiheiden ja työvälineiden perusteita. Erityinen painotus ketterissä ohjelmistotuotantomenetelmissä.
 
 Kurssi sisältää:
-* luentoja 4 tuntia viikossa
+* luentoja 2-6 tuntia viikossa, katso aikataulu alempaa
 * viikottaiset harjoitustehtävät (keskimäärin 5-7h/vk)
-* miniprojektin (4h/vk, neljä viimeistä viikkoa kurssista)
+* miniprojektin (6h/vk, kolme viimeistä viikkoa kurssista)
 
 Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin aikaa mikäli haluat tehdä kaikki harjoitustehtävät!
 
@@ -47,13 +47,7 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
   * [http://www.martinfowler.com/bliki/FlaccidScrum.html](http://www.martinfowler.com/bliki/FlaccidScrum.html)
   * [http://jamesshore.com/Blog/Dependency-Injection-Demystified.html](http://jamesshore.com/Blog/Dependency-Injection-Demystified.html)
 
-### Laskarit 1
-
-* [tehtävät](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/laskarit/1.md) deadline su 5.11. klo 23.59
-
-## Viikko 2
-
-### luento 3: ma 6.11. CK112 klo 12-14 
+### luento 3: to 2.11. CK112 klo 16-18 
 
 * aiheina
   * vaatimusmäärittely
@@ -71,7 +65,14 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
   * Rasmussen: The Agile Samurai, luvut 6-8
   * [http://xp123.com/articles/invest-in-good-stories-and-smart-tasks/](http://xp123.com/articles/invest-in-good-stories-and-smart-tasks/)
 
-### luento 4: ti 7.11. CK112 klo 12-14 
+
+### Laskarit 1
+
+* [tehtävät](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/laskarit/1.md) deadline su 5.11. klo 23.59
+
+## Viikko 2
+
+### luento 4: ma 6.11. CK112 klo 12-14 
 
 * aiheina
   * vaatimusmäärittely
@@ -90,7 +91,8 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
   * [http://jamesshore.com/Agile-Book/the_planning_game.html](http://jamesshore.com/Agile-Book/the_planning_game.html)
   * [http://www.mountaingoatsoftware.com/scrum/sprint-backlog](http://www.mountaingoatsoftware.com/scrum/sprint-backlog)
 
-### luento 5: to 9.11. CK112 klo 16-18
+
+### luento 5: ti 7.11. CK112 klo 12-14 
 
 * aiheet
   * testaus, osa 1
@@ -107,26 +109,7 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
   * [http://c2.com/cgi/wiki?InternalAndExternalQuality](http://c2.com/cgi/wiki?InternalAndExternalQuality)
   * [http://en.wikipedia.org/wiki/Mutation_testing](http://en.wikipedia.org/wiki/Mutation_testing)
 
-
-### Laskarit 2
-
-* [tehtävät](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/laskarit/2.md) deadline su 12.11. klo 23.59
-
-## Viikko 3
-
-**ei luentoja**
-
-### laskarit 3
-
-* [tehtävät](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/laskarit/3.md) deadline su 19.11. klo 23.59
-
-### miniprojektin aloitus
-
-* https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/Miniprojekti
-
-## Viikko 4
-
-### luento 6: ma 20.11. CK112 klo 12-14
+### luento 6: to 9.11. CK112 klo 16-18
 
 * aiheet
   * testaus, osa 2
@@ -151,7 +134,21 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
   * [http://www.satisfice.com/articles/what_is_et.shtml](http://www.satisfice.com/articles/what_is_et.shtml)
 
 
-### luento 7:  ti 21.11. CK112 klo 12-14
+### Laskarit 2
+
+* [tehtävät](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/laskarit/2.md) deadline su 12.11. klo 23.59
+
+## Viikko 3
+
+**ei luentoja**
+
+### laskarit 3
+
+* [tehtävät](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/laskarit/3.md) deadline su 19.11. klo 23.59
+
+## Viikko 4
+
+### luento 7: ma 20.11. CK112 klo 12-14
 
 * aiheet
   * ohjelmiston arkkitehtuuri
@@ -164,7 +161,7 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
   * http://alistair.cockburn.us/Walking+skeleton
   * [http://martinfowler.com/articles/designDead.html](http://martinfowler.com/articles/designDead.html)
 
-### luento 8: ke 22.11. CK112 klo 16-18
+### luento 8:  ti 21.11. CK112 klo 12-14
 
 * aiheet
   * ohjelmiston suunnittelu osa 1
@@ -187,7 +184,10 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 
 * [tehtävät](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/laskarit/4.md) deadline su 26.11. klo 23.59
 
-### miniprojekti: sprintin 1 demo ja sprintin 2 suunnittelu
+### miniprojektin aloitus
+
+* https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/Miniprojekti
+
 
 ## Viikko 5
 
@@ -218,7 +218,7 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 
 * [tehtävät](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/laskarit/5.md) deadline su 3.12. klo 23.59
 
-### miniprojekti: sprintin 2 demo ja sprintin 3 suunnittelu
+### miniprojekti: sprintin 1 demo ja sprintin 2 suunnittelu
 
 ## Viikko 6
 
@@ -246,7 +246,7 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 
 * [tehtävät](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/laskarit/6.md) deadline sunnuntaina 10.12. klo 23.59
 
-### miniprojekti: sprintin 3 demo ja sprintin 4 suunnittelu
+### miniprojekti: sprintin 2 demo ja sprintin 3 suunnittelu
 
 ## Viikko 7
 
