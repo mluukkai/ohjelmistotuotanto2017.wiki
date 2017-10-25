@@ -147,6 +147,10 @@ __**ei luentoja**__
 
 * [tehtävät](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/laskarit/3.md) deadline su 19.11. klo 23.59
 
+### miniprojektin aloitus
+
+* https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/Miniprojekti
+
 ## Viikko 4
 
 ### luento 7: ma 20.11. CK112 klo 12-14
@@ -185,10 +189,7 @@ __**ei luentoja**__
 
 * [tehtävät](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/laskarit/4.md) deadline su 26.11. klo 23.59
 
-### miniprojektin aloitus
-
-* https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/Miniprojekti
-
+### miniprojekti: sprintin 1 demo ja sprintin 2 suunnittelu
 
 ## Viikko 5
 
@@ -219,7 +220,7 @@ __**ei luentoja**__
 
 * [tehtävät](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/laskarit/5.md) deadline su 3.12. klo 23.59
 
-### miniprojekti: sprintin 1 demo ja sprintin 2 suunnittelu
+### miniprojekti: sprintin 2 demo ja sprintin 3 suunnittelu
 
 ## Viikko 6
 
