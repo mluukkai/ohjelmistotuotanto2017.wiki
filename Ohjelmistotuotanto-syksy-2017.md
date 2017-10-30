@@ -153,7 +153,7 @@ __**ei luentoja**__
 
 ## Viikko 4
 
-### luento 7: ma 20.11. CK112 klo 12-14
+### luento 7: ma 20.11. CK112 klo 16-18
 
 * aiheet
   * ohjelmiston arkkitehtuuri
