@@ -11,9 +11,13 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 **Kurssin opetusjärjestelyt ja arvosteluperusteet** on kuvattu tarkemmin [luennon 1 kalvoilta](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento1.pdf?raw=true)
 
 ## Ajankohtaista
+* Apua tehtävien tekoon telegramin lisksi _ohtupajassa_
+  * paja on ainakin ensimmäisellä kahdella viikolla to ja pe klo 14-16 salissa B221
+  * kolmannen viikon ajat saattavat olla hieman poikkeavat
 * kurssilla on [Telegram](https://telegram.org/) kanava [https://telegram.me/ohjelmistotuotanto](https://telegram.me/ohjelmistotuotanto) joka sillataan (kurssin ensimmäisen viikon aikana) irc-kanavalle *#ohtu2017* 
   * [Telegram](https://telegram.org/) on whatsappin/messengerin tyylinen ilmainen keskustelufoorumisovellus jota on mahollista käyttää selaimella, mobiililaitteilla ja windows/linux/osx-clienteillä
   *  **Huom:** kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä ja tälläisten kommenttien esittäjät poistetaan kanavalta
+
 
 ## Linkkejä
 * luentokalvot [1](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento1.pdf?raw=true) [2](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento2.pdf?raw=true) [3](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento3.pdf?raw=true) 
