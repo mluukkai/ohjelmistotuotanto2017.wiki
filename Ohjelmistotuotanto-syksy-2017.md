@@ -12,7 +12,7 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 
 ## Ajankohtaista
 * Apua tehtävien tekoon telegramin lisksi _ohtupajassa_
-  * paja on ainakin ensimmäisellä kahdella viikolla to ja pe klo 14-16 salissa B221
+  * paja to ja pe klo 14-16 salissa B221
   * kolmannen viikon ajat saattavat olla hieman poikkeavat
 * kurssilla on [Telegram](https://telegram.org/) kanava [https://telegram.me/ohjelmistotuotanto](https://telegram.me/ohjelmistotuotanto) joka sillataan (kurssin ensimmäisen viikon aikana) irc-kanavalle *#ohtu2017* 
   * [Telegram](https://telegram.org/) on whatsappin/messengerin tyylinen ilmainen keskustelufoorumisovellus jota on mahollista käyttää selaimella, mobiililaitteilla ja windows/linux/osx-clienteillä
@@ -21,10 +21,9 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 
 ## Linkkejä
 * luentokalvot [1](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento1.pdf?raw=true) [2](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento2.pdf?raw=true) [3](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento3.pdf?raw=true) 
-* laskarit: [1](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/laskarit/1.md) 
-  * laskarivihjeet: [1](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/laskarit/1-tips.md) 
+* laskarit: [1](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/laskarit/1.md) [2](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/laskarit/2.md) 
+  * laskarivihjeet: [1](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/laskarit/1-tips.md) [2](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/laskarit/2-tips.md)
 * tehtävien palautus https://studies.cs.helsinki.fi/ohtustats
-
 
 
 
