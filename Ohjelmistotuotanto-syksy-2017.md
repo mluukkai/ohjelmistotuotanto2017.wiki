@@ -120,25 +120,34 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 * aiheet
   * testaus, osa 2
     * TDD
+    * riippuvuuksien eristäminen mock-olioilla
     * User Storyjen automatisoitu hyväksymätestaus
     * Continuous integration, continuous delivery, continuous deployment
     * tutkiva testaaminen
+    * testaaminen tuotannossa (blue-green-deployment, canary-release, feature-toggle)
 * [kalvot](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento6.pdf?raw=true)
 * taustamateriaalia
-  * [http://jamesshore.com/Agile-Book/test_driven_development.html](http://jamesshore.com/Agile-Book/test_driven_development.html)
-  * [http://butunclebob.com/ArticleS.UncleBob.TheThreeRulesOfTdd](http://butunclebob.com/ArticleS.UncleBob.TheThreeRulesOfTdd)
-  * [http://martinfowler.com/articles/mocksArentStubs.html](http://martinfowler.com/articles/mocksArentStubs.html)
-  * [http://testobsessed.com/wp-content/uploads/2011/04/atddexample.pdf](http://testobsessed.com/wp-content/uploads/2011/04/atddexample.pdf)
-  * [http://www.methodsandtools.com/archive/archive.php?id=23](http://www.methodsandtools.com/archive/archive.php?id=23)
-  * [http://www.methodsandtools.com/archive/archive.php?id=72](http://www.methodsandtools.com/archive/archive.php?id=72)
-  * [http://dannorth.net/introducing-bdd/](http://dannorth.net/introducing-bdd/)
+  * TDD
+    * [http://jamesshore.com/Agile-Book/test_driven_development.html](http://jamesshore.com/Agile-Book/test_driven_development.html)
+    * [http://butunclebob.com/ArticleS.UncleBob.TheThreeRulesOfTdd](http://butunclebob.com/ArticleS.UncleBob.TheThreeRulesOfTdd)
+  * http://martinfowler.com/articles/mocksArentStubs.html
+  * ATDD/BDD
+    * [http://testobsessed.com/wp-content/uploads/2011/04/atddexample.pdf](http://testobsessed.com/wp-content/uploads/2011/04/atddexample.pdf)
+    * http://www.methodsandtools.com/archive/archive.php?id=23
+    * http://www.methodsandtools.com/archive/archive.php?id=72
+    * [http://dannorth.net/introducing-bdd/](http://dannorth.net/introducing-bdd/)
   * [http://seleniumhq.org/docs/03_webdriver.html](http://seleniumhq.org/docs/03_webdriver.html)
-  * [http://www.stevemcconnell.com/ieeesoftware/bp04.htm](http://www.stevemcconnell.com/ieeesoftware/bp04.htm)
-  * [http://martinfowler.com/articles/continuousIntegration.html](http://martinfowler.com/articles/continuousIntegration.html)
-  * [http://www.thoughtworks.com/insights/blog/case-continuous-delivery](http://www.thoughtworks.com/insights/blog/case-continuous-delivery)
-  * [http://www.satisfice.com/articles/et-article.pdf](http://www.satisfice.com/articles/et-article.pdf)
-  * [http://www.satisfice.com/articles/what_is_et.shtml](http://www.satisfice.com/articles/what_is_et.shtml)
-
+  * Continuous integration, continuous delivery, continuous deployment
+    * [http://www.stevemcconnell.com/ieeesoftware/bp04.htm](http://www.stevemcconnell.com/ieeesoftware/bp04.htm)
+    * http://martinfowler.com/articles/continuousIntegration.html
+    * [http://www.thoughtworks.com/insights/blog/case-continuous-delivery](http://www.thoughtworks.com/insights/blog/case-continuous-delivery)
+  * tutkiva testaaminen
+    * [http://www.satisfice.com/articles/et-article.pdf](http://www.satisfice.com/articles/et-article.pdf)
+    * [http://www.satisfice.com/articles/what_is_et.shtml](http://www.satisfice.com/articles/what_is_et.shtml)
+  * tuotannossa testaaminen
+    * <https://martinfowler.com/articles/qa-in-production.html>
+    * <https://martinfowler.com/bliki/BlueGreenDeployment.html>
+    * <https://martinfowler.com/bliki/CanaryRelease.html>
 
 ### Laskarit 2
 
