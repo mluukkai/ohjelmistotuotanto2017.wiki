@@ -148,6 +148,7 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
     * <https://martinfowler.com/articles/qa-in-production.html>
     * <https://martinfowler.com/bliki/BlueGreenDeployment.html>
     * <https://martinfowler.com/bliki/CanaryRelease.html>
+  * https://martinfowler.com/bliki/DevOpsCulture.html
 
 ### Laskarit 2
 
