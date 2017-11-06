@@ -162,9 +162,20 @@ __**ei luentoja**__
 
 * [tehtävät](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/laskarit/3.md) deadline su 19.11. klo 23.59
 
-### miniprojektin aloitus
+## miniprojektin
 
+### aloitustilaisuudet
+
+_Osallistu yhteen tilasuuteen_. Paikalla oltava alusta loppuun. Jos olet jo muodostanut miniprojektiryhmän, kaikkien tulee osallistua samaan tilaisuuteen.
+
+* ma 12.30-14 CK112 
+* ti 12-14 CK112 
+* to 16-18 CK112 
+
+Lisätietoa osoitteesta
 * https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/Miniprojekti
+
+
 
 ## Viikko 4
 
