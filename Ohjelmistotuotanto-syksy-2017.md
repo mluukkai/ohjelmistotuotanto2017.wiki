@@ -11,6 +11,11 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 **Kurssin opetusjärjestelyt ja arvosteluperusteet** on kuvattu tarkemmin [luennon 1 kalvoilta](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento1.pdf?raw=true)
 
 ## Ajankohtaista
+* Miniprojektien aloitustilaisuudet
+  * ma 13.11. klo 12.30-14 CK112 
+  * ti 14.11. klo 12-14 CK112 
+  * to 16.11. klo 16-18 CK112 
+  * _Osallistu yhteen tilasuuteen_. Paikalla oltava alusta loppuun. Jos olet jo muodostanut miniprojektiryhmän, kaikkien ryhmäläisten tulee osallistua samaan tilaisuuteen.
 * Apua tehtävien tekoon telegramin lisksi _ohtupajassa_
   * paja to ja pe klo 14-16 salissa B221
   * kolmannen viikon ajat saattavat olla hieman poikkeavat
