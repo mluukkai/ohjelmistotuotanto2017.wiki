@@ -5,4 +5,4 @@ luennot [1](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvo
 laskarit [1](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/laskarit/1.md) [2](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/laskarit/2.md) [3](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/laskarit/3.md) 
 
 [miniprojekti](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojekti)
-* [arvosteluperusteet](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojektin-arvosteluperusteet#ensimmäisen-sprintin-arvosteluperusteet)
+* [arvosteluperusteet](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojektin-arvosteluperusteet)
