@@ -16,6 +16,7 @@
 * Projekti tehdään noin 4-6 hengen ryhmissä
 * Projektissa ohjelmoidaan jonkin verran, pääpaino ei kuitenkaan ole ohjelmoinnissa vaan systemaattisen prosessin (tästä lisää myöhemmin) noudattamisessa
 * **jokaisen ryhmän jäsenen on tarkoitus tehdä kunkin sprintin aikana töitä noin 6 tuntia projektin eteen**
+  * asiakastapaamisiin menevää aikaa ei lasketa viikoittaiseen työaikaan!
 * ryhmä tekee kussakin sprintissä sen minkä se sprinttiin varatussa ajassa pystyy tekemään, ei enempää eikä vähempää
 
 ## Ryhmän muodostaminen
