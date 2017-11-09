@@ -108,8 +108,13 @@
 * Backlogit voi toteuttaa esim. Google Docs -spreadsheetinä, mallia voi ottaa seuraavista:
  * erään ohtuprojektin [backlogit](https://docs.google.com/spreadsheets/d/13RzIZI2NFFuV0zdRjrrfoC-CrootK8AZNuHS571Wlxo/edit#gid=1)
  * <http://www.mountaingoatsoftware.com/scrum/sprint-backlog> (tämä on sikäli huono, että siitä eivät ilmene taskin tekijät)
+ * backlogit voi tehdä Google Docsin sijaan myös johonkin backlogien ylläpitämiseen tarkoitettuun työkaluun
+   * kannattaa varmistaa, että työkalu kuitenkin tulee edellä lueteltuja vaatimuksia
+   * esim. https://trello.com ei tue scrum-tyylisiä backlogeja oikeastaan ollenkaan, ja **Trelloa kannattaakin välttää tässä projektissa**
 
 ### Definition of done
+
+Seuraavassa lähtökohta definition donelle. Ryhmän tuleemääritellä github-repositorioon oma, omiin lähtökohtiin sopiva DoD
 
 * User storyille tulee määritellä hyväksymäkriteerit, jotka dokumentoidaan [Cucumberin](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/web/cucumber.md) featureiksi
   * hyvänä käytänteenä on laittaa README:stä linkki hyväksymäkriteerit määritteleviin tiedostoihin
@@ -118,7 +123,7 @@
 * Koodin ylläpidettävyyden tulee olla mahdollisimman hyvä
   * järkevä nimeäminen
   * järkevä/selkeä ja perusteltu arkkitehtuuri
-  * hyvän oliosuunnittelun periaatteita (luennot 7 ja 8) tulee noudattaa
+  * yhtenäinen koodityyli
 
 ### Repositorio ja README
 
