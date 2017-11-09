@@ -20,7 +20,6 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
   * _Osallistu yhteen tilasuuteen_. Paikalla oltava alusta loppuun. Jos olet jo muodostanut miniprojektiryhmän, kaikkien ryhmäläisten tulee osallistua samaan tilaisuuteen.
 * Apua tehtävien tekoon telegramin lisksi _ohtupajassa_
   * paja to ja pe klo 14-16 salissa B221
-  * kolmannen viikon ajat saattavat olla hieman poikkeavat
 * kurssilla on [Telegram](https://telegram.org/) kanava [https://telegram.me/ohjelmistotuotanto](https://telegram.me/ohjelmistotuotanto) joka sillataan (kurssin ensimmäisen viikon aikana) irc-kanavalle *#ohtu2017* 
   * [Telegram](https://telegram.org/) on whatsappin/messengerin tyylinen ilmainen keskustelufoorumisovellus jota on mahollista käyttää selaimella, mobiililaitteilla ja windows/linux/osx-clienteillä
   *  **Huom:** kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä ja tälläisten kommenttien esittäjät poistetaan kanavalta
