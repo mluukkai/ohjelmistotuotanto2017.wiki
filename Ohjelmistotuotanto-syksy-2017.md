@@ -4,14 +4,15 @@ Kurssi sisältää:
 * luentoja 2-6 tuntia viikossa, katso aikataulu alempaa
 * viikottaiset harjoitustehtävät (varaa laskareihin aikaa keskimäärin 4-8h/vk)
   * ensimmäiset kolmet laskarit sisältävät enemmän tehtäviä kuin tekemistä kuin kurssin loppupään laskarit
-* miniprojektin (varaa aikaa 6h/viikossa, neljä viimeistä viikkoa kurssista)
+* [miniprojektin](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojekti) (varaa aikaa 6h/viikossa, neljä viimeistä viikkoa kurssista)
 
 Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin aikaa mikäli haluat tehdä kaikki harjoitustehtävät!
 
 **Kurssin opetusjärjestelyt ja arvosteluperusteet** on kuvattu tarkemmin [luennon 1 kalvoilta](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento1.pdf?raw=true)
 
 ## Ajankohtaista
-* Miniprojektien aloitustilaisuudet
+* Tietoa [miniprojekteista](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojekti) 
+* [Miniprojektien](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojekti) (varaa aikaa 6h/viikossa, neljä viimeistä viikkoa kurssista) aloitustilaisuudet
   * ma 13.11. klo 12.30-14 CK112 
   * ti 14.11. klo 12-14 CK112 
   * to 16.11. klo 16-18 CK112 
@@ -167,9 +168,7 @@ __**ei luentoja**__
 
 * [tehtävät](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/laskarit/3.md) deadline su 19.11. klo 23.59
 
-## miniprojektin
-
-### aloitustilaisuudet
+## miniprojektin aloitustilaisuudet
 
 _Osallistu yhteen tilasuuteen_. Paikalla oltava alusta loppuun. Jos olet jo muodostanut miniprojektiryhmän, kaikkien tulee osallistua samaan tilaisuuteen.
 
@@ -177,8 +176,8 @@ _Osallistu yhteen tilasuuteen_. Paikalla oltava alusta loppuun. Jos olet jo muod
 * ti 12-14 CK112 
 * to 16-18 CK112 
 
-Lisätietoa osoitteesta
-* https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/Miniprojekti
+Lisätietoa miniprojektista
+*  https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojekti
 
 
 
