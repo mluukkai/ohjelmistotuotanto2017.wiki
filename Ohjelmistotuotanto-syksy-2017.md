@@ -12,7 +12,8 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 
 ## Ajankohtaista
 * Tietoa [miniprojekteista](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojekti) 
-* [Miniprojektien](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojekti) (varaa aikaa 6h/viikossa, neljä viimeistä viikkoa kurssista) aloitustilaisuudet
+  *  varaa miniprojektille aikaa 6h/viikossa!
+* [Miniprojektien](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojekti) aloitustilaisuudet
   * ma 13.11. klo 12.30-14 CK112 
   * ti 14.11. klo 12-14 CK112 
   * to 16.11. klo 16-18 CK112 
