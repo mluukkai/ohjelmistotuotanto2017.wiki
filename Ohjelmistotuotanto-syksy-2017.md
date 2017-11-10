@@ -172,9 +172,9 @@ __**ei luentoja**__
 
 _Osallistu yhteen tilasuuteen_. Paikalla oltava alusta loppuun. Jos olet jo muodostanut miniprojektiryhmän, kaikkien tulee osallistua samaan tilaisuuteen.
 
-* ma 12.30-14 _sali ei vielä tiedossa_  
-* ti 12-14 _sali ei vielä tiedossa_  
-* to 16-18 _sali ei vielä tiedossa_  
+* ma 12.30-14 B119  
+* ti 12-14 B120  
+* to 16-18 B120  
 
 Lisätietoa miniprojektista
 *  https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojekti
