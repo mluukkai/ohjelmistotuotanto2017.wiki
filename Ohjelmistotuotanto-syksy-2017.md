@@ -14,9 +14,9 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 * Tietoa [miniprojekteista](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojekti) 
   *  varaa miniprojektille aikaa 6h/viikossa (+asiakastapaamisiin menevä aika)
 * [Miniprojektien](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojekti) aloitustilaisuudet
-  * ma 13.11. klo 12.30-14 _sali ei vielä tiedossa_ 
-  * ti 14.11. klo 12-14 _sali ei vielä tiedossa_  
-  * to 16.11. klo 16-18 _sali ei vielä tiedossa_  
+  * ma 13.11. klo 12.30-14 B119
+  * ti 14.11. klo 12-14 B120  
+  * to 16.11. klo 16-18 B120  
   * _Osallistu yhteen tilasuuteen_. Paikalla oltava alusta loppuun. Jos olet jo muodostanut miniprojektiryhmän, kaikkien ryhmäläisten tulee osallistua samaan tilaisuuteen.
 * Apua tehtävien tekoon telegramin lisksi _ohtupajassa_
   * paja to ja pe klo 14-16 salissa B221
