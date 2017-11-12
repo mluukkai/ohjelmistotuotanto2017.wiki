@@ -19,7 +19,13 @@ Miniprojektista saatavat kurssipisteet määräytyvät seuraavasti
 
 ## Ensimmäisen sprintin arvosteluperusteet:
 
-Projekti tulee olla rekisteröity osoitteeseen TBD
+Projekti tulee olla rekisteröity osoitteeseen https://studies.cs.helsinki.fi/ohtustats
+* yksi ryhmäläinen kirjautuu järjestelmään, menee välilehdelle miniprojects
+* luo projektin create project -napista avautuvasta lomakkeesta
+*ja jakaa muille ryhmäläisille luodin projektin id:n
+* muut kirjautuvat järjestelmään ja liittyvät id:n avulla ryhmään join project_ -napista avautuvasta lomakkeesta
+
+**Jokaisen ryhmäläisen on oltava rekisteröitynyt projektiin viimeistään ensimmäisen sprintin asiakaspalaverissa.** 
 
 Linkit projektin backlogeihin ja muihin dokumentteihin (ja niihin tulee olla koko maailmalla lukuoikeus), ja travisiin tulee laittaa projektin githubin README:hen!
 
