@@ -27,7 +27,12 @@
   * to 16.11. 16-18 CK112 
 * Jokaisen _tulee osallistua yhteen tilaisuuteen_. Paikalla on oltava alusta loppuun. Jos olet jo muodostanut miniprojektiryhmän, kaikkien tulee osallistua samaan tilaisuuteen.
 
-* Ryhmä keksii itselleen nimen, luo Github-repositorion ja rekisteröi itsensä osoitteeseen tdb
+* Ryhmä keksii itselleen nimen, luo Github-repositorion ja rekisteröi itsensä osoitteeseen https://studies.cs.helsinki.fi/ohtustats
+  * yksi ryhmäläinen kirjautuu järjestelmään, menee välilehdelle _miniprojects_ 
+  * luo projektin _create project_ -napista avautuvasta lomakkeesta
+  * ja jakaa muille ryhmäläisille luodin projektin id:n
+  * muut kirjautuvat järjestelmään ja liittyvät id:n avulla ryhmään join project_ -napista avautuvasta lomakkeesta
+
 * kun tulet asiakastapaamiseen, sinun on syytä tuntea viikkojen 1-2 luennoilla käsitellyt asiat: 
   * scrum
   * sprintti
