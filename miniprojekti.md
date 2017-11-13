@@ -18,6 +18,7 @@
 * **jokaisen ryhmän jäsenen on tarkoitus tehdä kunkin sprintin aikana töitä noin 6 tuntia projektin eteen**
   * asiakastapaamisiin menevää aikaa ei lasketa viikoittaiseen työaikaan!
 * ryhmä tekee kussakin sprintissä sen minkä se sprinttiin varatussa ajassa pystyy tekemään, ei enempää eikä vähempää
+* miniprojektin [speksi](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojekti-speksi)
 
 ## Ryhmän muodostaminen
 
