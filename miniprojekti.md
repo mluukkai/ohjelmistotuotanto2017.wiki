@@ -23,9 +23,9 @@
 ## Ryhmän muodostaminen
 
 * Ryhmä muodostetaan "spontaanisti" tai tulemalla paikalle miniprojektien aloitustilaisuuteen
-  * ma 13.11. 12.30-14 CK112 
-  * ti 14.11. 12-14 CK112 
-  * to 16.11. 16-18 CK112 
+  * ma 13.11. 12.30-14 B119
+  * ti 14.11. 12-14 B120
+  * to 16.11. 16-18 B120 
 * Jokaisen _tulee osallistua yhteen tilaisuuteen_. Paikalla on oltava alusta loppuun. Jos olet jo muodostanut miniprojektiryhmän, kaikkien tulee osallistua samaan tilaisuuteen.
 
 * Ryhmä keksii itselleen nimen, luo Github-repositorion ja rekisteröi itsensä osoitteeseen https://studies.cs.helsinki.fi/ohtustats
