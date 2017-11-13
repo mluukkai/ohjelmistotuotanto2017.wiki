@@ -85,6 +85,8 @@
 
 ## Tekniset ja prosessiin liittyvät vaatimukset
 
+> Huomaa: Vaatimukset &#x2248; oppimistavoitteet
+
 * Ryhmä laatii yhdessä asiakkaan kanssa Product backlogin
   * Vaatimukset kirjataan backlogiin User story:inä
 * Sprintin suunnittelun yhteydessä ryhmä sitoutuu toteuttamaan sopivan määrän Backlogin kärjessä olevista User storyistä
@@ -113,11 +115,11 @@
   * taskin tila (esim. aloitettu, ohjelmoitu, testauksessa, valmis)
   * taskin tekijä(t)
 * Backlogit voi toteuttaa esim. Google Docs -spreadsheetinä, mallia voi ottaa seuraavista:
- * erään ohtuprojektin [backlogit](https://docs.google.com/spreadsheets/d/13RzIZI2NFFuV0zdRjrrfoC-CrootK8AZNuHS571Wlxo/edit#gid=1)
- * <http://www.mountaingoatsoftware.com/scrum/sprint-backlog> (tämä on sikäli huono, että siitä eivät ilmene taskin tekijät)
- * backlogit voi tehdä Google Docsin sijaan myös johonkin backlogien ylläpitämiseen tarkoitettuun työkaluun
-   * kannattaa varmistaa, että työkalu kuitenkin tulee edellä lueteltuja vaatimuksia
-   * esim. https://trello.com ei tue scrum-tyylisiä backlogeja oikeastaan ollenkaan, ja **Trelloa kannattaakin välttää tässä projektissa**
+  * erään ohtuprojektin [backlogit](https://docs.google.com/spreadsheets/d/13RzIZI2NFFuV0zdRjrrfoC-CrootK8AZNuHS571Wlxo/edit#gid=1)
+  * <http://www.mountaingoatsoftware.com/scrum/sprint-backlog> (tämä on sikäli huono, että siitä eivät ilmene taskin tekijät)
+* backlogit voi tehdä Google Docsin sijaan myös johonkin backlogien ylläpitämiseen tarkoitettuun työkaluun
+  * kannattaa varmistaa, että työkalu kuitenkin tulee edellä lueteltuja vaatimuksia
+  * esim. https://trello.com ei tue scrum-tyylisiä backlogeja oikeastaan ollenkaan, ja **Trelloa kannattaakin välttää tässä projektissa**
 
 ### Definition of done
 
