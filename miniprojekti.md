@@ -157,4 +157,4 @@ README:ssa tulee löytyä ainakin seuraavat asiat:
 
 ## Työn arvostelu
 
-Arvosteluperusteet löytyvät [täältä](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/Miniprojektin-arvosteluperusteita)
+Arvosteluperusteet löytyvät [täältä](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojektin-arvosteluperusteet)
