@@ -6,3 +6,4 @@ laskarit [1](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/lask
 
 [miniprojekti](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojekti)
 * [arvosteluperusteet](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojektin-arvosteluperusteet)
+* [speksi](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojekti-speksi)
