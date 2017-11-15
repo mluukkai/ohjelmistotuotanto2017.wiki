@@ -130,7 +130,6 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
     * User Storyjen automatisoitu hyväksymätestaus
     * Continuous integration, continuous delivery, continuous deployment
     * tutkiva testaaminen
-    * testaaminen tuotannossa (blue-green-deployment, canary-release, feature-toggle)
 * [kalvot](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento6.pdf?raw=true)
 * taustamateriaalia
   * TDD
@@ -150,11 +149,6 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
   * tutkiva testaaminen
     * [http://www.satisfice.com/articles/et-article.pdf](http://www.satisfice.com/articles/et-article.pdf)
     * [http://www.satisfice.com/articles/what_is_et.shtml](http://www.satisfice.com/articles/what_is_et.shtml)
-  * tuotannossa testaaminen
-    * <https://martinfowler.com/articles/qa-in-production.html>
-    * <https://martinfowler.com/bliki/BlueGreenDeployment.html>
-    * <https://martinfowler.com/bliki/CanaryRelease.html>
-  * https://martinfowler.com/bliki/DevOpsCulture.html
 
 ### Laskarit 2
 
@@ -186,6 +180,7 @@ Lisätietoa miniprojektista
 ### luento 7: ma 20.11. CK112 klo 16-18
 
 * aiheet
+  * testaaminen tuotannossa (blue-green-deployment, canary-release, feature-toggle, devops)
   * ohjelmiston arkkitehtuuri
   * arkkitehtuuri ketterissä menetelmissä
 * [kalvot](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento7.pdf?raw=true)
@@ -205,6 +200,11 @@ Lisätietoa miniprojektista
 * [kalvot](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento8.pdf?raw=true)
 * [kalvoihin liittyvä koodi](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/web/luento8.md)
 * taustamateriaalia
+  * tuotannossa testaaminen
+    * <https://martinfowler.com/articles/qa-in-production.html>
+    * <https://martinfowler.com/bliki/BlueGreenDeployment.html>
+    * <https://martinfowler.com/bliki/CanaryRelease.html>
+  * https://martinfowler.com/bliki/DevOpsCulture.html
   * [http://www.ibm.com/developerworks/java/library/j-eaed4/index.html](http://www.ibm.com/developerworks/java/library/j-eaed4/index.html)
   * [http://www.objectmentor.com/resources/articles/srp.pdf](http://www.objectmentor.com/resources/articles/srp.pdf)
   * [http://www.artima.com/lejava/articles/designprinciples.html](http://www.artima.com/lejava/articles/designprinciples.html)
