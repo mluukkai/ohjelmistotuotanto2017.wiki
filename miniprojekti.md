@@ -77,6 +77,10 @@
 
 * Sprint 4 demot (=loppudemot)
   * jokainen ryhmä osallistuu yhteen noin 2 h kestoiseen demotilaisuuteen
+  * tilaisuuksia järjestetään kaksi:
+    * ti 12.12. 12-14 _sali ilmoitetaan myöhemmin_ 
+    * to 14.12. 16-18 _sali ilmoitetaan myöhemmin_
+  * ryhmän tulee varata oma demoaikansa [täällä](https://docs.google.com/document/d/1AZ95kE5PL5HmH3YYUgcY1SXuhrDzOfwzwwd1EdMGH7A/edit?usp=sharin)
 
 ## Toteutettava ohjelmisto
 
