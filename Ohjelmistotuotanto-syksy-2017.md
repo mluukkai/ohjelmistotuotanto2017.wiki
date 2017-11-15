@@ -291,7 +291,8 @@ Lisätietoa miniprojektista
 
 ### miniprojekti, loppudemot
 
-* Miniprojektien loppudemot 
+* Sprint 4 demot (=loppudemot)
+  * ks. tiedot [miniprojektin sivulta](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojekti#viikko-7-11-1712)
 
 ## kurssikoe
 
