@@ -185,6 +185,12 @@ Lisätietoa miniprojektista
   * arkkitehtuuri ketterissä menetelmissä
 * [kalvot](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento7.pdf?raw=true)
 * taustamateriaalia
+  * tuotannossa testaaminen
+    * <https://martinfowler.com/articles/qa-in-production.html>
+    * <https://martinfowler.com/bliki/BlueGreenDeployment.html>
+    * <https://martinfowler.com/bliki/CanaryRelease.html>
+  * https://martinfowler.com/bliki/DevOpsCulture.html
+  * https://trunkbaseddevelopment.com
   * [http://msdn.microsoft.com/en-us/architecture/ff476940](http://msdn.microsoft.com/en-us/architecture/ff476940)
   * [http://jamesshore.com/Agile-Book/incremental_design.html](http://jamesshore.com/Agile-Book/incremental_design.html)
   * [http://butunclebob.com/ArticleS.UncleBob.IncrementalArchitecture](http://butunclebob.com/ArticleS.UncleBob.IncrementalArchitecture)
@@ -200,12 +206,8 @@ Lisätietoa miniprojektista
 * [kalvot](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento8.pdf?raw=true)
 * [kalvoihin liittyvä koodi](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/web/luento8.md)
 * taustamateriaalia
-  * tuotannossa testaaminen
-    * <https://martinfowler.com/articles/qa-in-production.html>
-    * <https://martinfowler.com/bliki/BlueGreenDeployment.html>
-    * <https://martinfowler.com/bliki/CanaryRelease.html>
-  * https://martinfowler.com/bliki/DevOpsCulture.html
-  * [http://www.ibm.com/developerworks/java/library/j-eaed4/index.html](http://www.ibm.com/developerworks/java/library/j-eaed4/index.html)
+  * [http://www.ibm.com/developerworks/java/library/j-eaed4/index.html]
+(http://www.ibm.com/developerworks/java/library/j-eaed4/index.html)
   * [http://www.objectmentor.com/resources/articles/srp.pdf](http://www.objectmentor.com/resources/articles/srp.pdf)
   * [http://www.artima.com/lejava/articles/designprinciples.html](http://www.artima.com/lejava/articles/designprinciples.html)
   * [http://www.oodesign.com/strategy-pattern.html](http://www.oodesign.com/strategy-pattern.html)
