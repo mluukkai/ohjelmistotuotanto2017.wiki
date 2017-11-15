@@ -182,7 +182,6 @@ Lisätietoa miniprojektista
 * aiheet
   * testaaminen tuotannossa (blue-green-deployment, canary-release, feature-toggle, devops)
   * ohjelmiston arkkitehtuuri
-  * arkkitehtuuri ketterissä menetelmissä
 * [kalvot](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento7.pdf?raw=true)
 * taustamateriaalia
   * tuotannossa testaaminen
@@ -191,31 +190,33 @@ Lisätietoa miniprojektista
     * <https://martinfowler.com/bliki/CanaryRelease.html>
   * https://martinfowler.com/bliki/DevOpsCulture.html
   * https://trunkbaseddevelopment.com
-  * [http://msdn.microsoft.com/en-us/architecture/ff476940](http://msdn.microsoft.com/en-us/architecture/ff476940)
-  * [http://jamesshore.com/Agile-Book/incremental_design.html](http://jamesshore.com/Agile-Book/incremental_design.html)
-  * [http://butunclebob.com/ArticleS.UncleBob.IncrementalArchitecture](http://butunclebob.com/ArticleS.UncleBob.IncrementalArchitecture)
-  * http://alistair.cockburn.us/Walking+skeleton
-  * [http://martinfowler.com/articles/designDead.html](http://martinfowler.com/articles/designDead.html)
 
 ### luento 8:  ti 21.11. CK112 klo 12-14
 
 * aiheet
+  * arkkitehtuuri ketterissä menetelmissä
   * ohjelmiston suunnittelu osa 1
     * oliosuunnittelun periaatteita
     * suunnittelumalleja: composed method, static factory, strategy, command, template method
 * [kalvot](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento8.pdf?raw=true)
 * [kalvoihin liittyvä koodi](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/web/luento8.md)
 * taustamateriaalia
-  * [http://www.ibm.com/developerworks/java/library/j-eaed4/index.html]
+  * [http://jamesshore.com/Agile-Book/incremental_design.html](http://jamesshore.com/Agile-Book/incremental_design.html)
+  * [http://butunclebob.com/ArticleS.UncleBob.IncrementalArchitecture](http://butunclebob.com/ArticleS.UncleBob.IncrementalArchitecture)
+  * http://alistair.cockburn.us/Walking+skeleton
+  * [http://martinfowler.com/articles/designDead.html](http://martinfowler.com/articles/designDead.html)
+  * ohjelmiston suunnittelu
+    * [http://www.ibm.com/developerworks/java/library/j-eaed4/index.html]
 (http://www.ibm.com/developerworks/java/library/j-eaed4/index.html)
-  * [http://www.objectmentor.com/resources/articles/srp.pdf](http://www.objectmentor.com/resources/articles/srp.pdf)
-  * [http://www.artima.com/lejava/articles/designprinciples.html](http://www.artima.com/lejava/articles/designprinciples.html)
-  * [http://www.oodesign.com/strategy-pattern.html](http://www.oodesign.com/strategy-pattern.html)
-  * [http://sourcemaking.com/design_patterns/strategy](http://sourcemaking.com/design_patterns/strategy)
-  * [http://www.oodesign.com/command-pattern.html](http://www.oodesign.com/command-pattern.html)
-  * [http://sourcemaking.com/design_patterns/command](http://sourcemaking.com/design_patterns/command)
-  * [http://www.oodesign.com/template-method-pattern.html](http://www.oodesign.com/template-method-pattern.html)
-  * [http://www.netobjectives.com/PatternRepository/index.php?title=TheTemplateMethodPattern](http://www.netobjectives.com/PatternRepository/index.php?title=TheTemplateMethodPattern)
+    * [http://www.objectmentor.com/resources/articles/srp.pdf](http://www.objectmentor.com/resources/articles/srp.pdf)
+    * [http://www.artima.com/lejava/articles/designprinciples.html](http://www.artima.com/lejava/articles/designprinciples.html)
+  * suunnittelumallit    
+    * [http://www.oodesign.com/strategy-pattern.html](http://www.oodesign.com/strategy-pattern.html)
+    * [http://sourcemaking.com/design_patterns/strategy](http://sourcemaking.com/design_patterns/strategy)
+    * [http://www.oodesign.com/command-pattern.html](http://www.oodesign.com/command-pattern.html)
+    * [http://sourcemaking.com/design_patterns/command](http://sourcemaking.com/design_patterns/command)
+    * [http://www.oodesign.com/template-method-pattern.html](http://www.oodesign.com/template-method-pattern.html)
+    * [http://www.netobjectives.com/PatternRepository/index.php?title=TheTemplateMethodPattern](http://www.netobjectives.com/PatternRepository/index.php?title=TheTemplateMethodPattern)
 
 ### Laskarit 4
 
