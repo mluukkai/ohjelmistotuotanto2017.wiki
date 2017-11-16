@@ -154,6 +154,21 @@ README:ssa tulee löytyä ainakin seuraavat asiat:
 * mahdollisten koodikirjastojen käyttöönotto, testien tekeminen ja CI:n konfigurointi tulee viemään ainakin alussa todella paljon aikaa
 * jos haluatte käyttää tietokantaa, on Tikapestakin tuttu _sqlite_ hyvä vaihtoehto  
   * Tikapen laskareissa käytetyn todo-sovelluksen gradle-versio osoitteessa https://github.com/mluukkai/tikape-todo
+  * Muutamilla on ollut ongelma _sqlite3_-asennuksessa (fuksilaitteessa 2016):
+
+<pre>
+error-viestissä valitetaan postfixista, jonka asennus on ilmeisesti joskus jäänyt kesken.
+
+Postfixiä ei kuitenkaan pystynyt poistamaan ennen kuin sen asennus oli viety loppuun.
+
+Ongelma ratkesi asentamalla ensin postfix uudelleen
+- jos postfixin asennuksessa tuli error tiedoston /etc/mailname puuttumisesta, saatiin se korjattua luomalla tiedosto komennolla sudo touch /etc/mailname
+- jonka jälkeen sinne tietostoon vielä kirjoittaa ihan mitä vaan tekstiä esim. komennolla sudo nano /etc/mailname
+- Postfixin onnistuneen asennuksen jälkeen sen pystyi vihdoin purge komennolla poistamaan,
+
+Tämän jälkeen sqliten pystyi asentamaan normaalisti.
+</pre>
+
 * viikon 3 laskareista kannattaa ottaa mallia cucumberilla tapahtuvaan storyjen testaamiseen 
 * Ohjelmoinnin jatkokurssilla on tehty graafisia käyttöliittymiä viime keväästä asti JavaFX-kirjastolla. JavaFX:n   automatisoitu testaaminen on mahdollista [TestFX](https://github.com/TestFX/TestFX)-kirjaston avulla. Kirjaston dokumentaatio ei ole parhaasta päästä
   * yksinkertainen gradle+javaFX+cucumber+travis esimerkkikonfiguraatio osoitteessa https://github.com/mluukkai/fx-testing
