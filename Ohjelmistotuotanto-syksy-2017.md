@@ -13,11 +13,6 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 ## Ajankohtaista
 * Tietoa [miniprojekteista](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojekti) 
   *  varaa miniprojektille aikaa 6h/viikossa (+asiakastapaamisiin menevä aika)
-* [Miniprojektien](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojekti) aloitustilaisuudet
-  * ma 13.11. klo 12.30-14 B119
-  * ti 14.11. klo 12-14 B120  
-  * to 16.11. klo 16-18 B120  
-  * _Osallistu yhteen tilasuuteen_. Paikalla oltava alusta loppuun. Jos olet jo muodostanut miniprojektiryhmän, kaikkien ryhmäläisten tulee osallistua samaan tilaisuuteen.
 * Apua tehtävien tekoon telegramin lisksi _ohtupajassa_
   * paja to ja pe klo 14-16 salissa B221
 * kurssilla on [Telegram](https://telegram.org/) kanava [https://telegram.me/ohjelmistotuotanto](https://telegram.me/ohjelmistotuotanto) joka sillataan (kurssin ensimmäisen viikon aikana) irc-kanavalle *#ohtu2017* 
@@ -191,32 +186,24 @@ Lisätietoa miniprojektista
   * https://martinfowler.com/bliki/DevOpsCulture.html
   * https://trunkbaseddevelopment.com
 
-### luento 8:  ti 21.11. CK112 klo 12-14
+### luento 8: ti 21.11. CK112 klo 12-14
 
 * aiheet
   * arkkitehtuuri ketterissä menetelmissä
-  * ohjelmiston suunnittelu osa 1
+  * ohjelmiston suunnittelu 
     * oliosuunnittelun periaatteita
-    * suunnittelumalleja: composed method, static factory, strategy, command, template method
 * [kalvot](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento8.pdf?raw=true)
-* [kalvoihin liittyvä koodi](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/web/luento8.md)
+
 * taustamateriaalia
   * [http://jamesshore.com/Agile-Book/incremental_design.html](http://jamesshore.com/Agile-Book/incremental_design.html)
   * [http://butunclebob.com/ArticleS.UncleBob.IncrementalArchitecture](http://butunclebob.com/ArticleS.UncleBob.IncrementalArchitecture)
   * http://alistair.cockburn.us/Walking+skeleton
-  * [http://martinfowler.com/articles/designDead.html](http://martinfowler.com/articles/designDead.html)
-  * ohjelmiston suunnittelu
-    * [http://www.ibm.com/developerworks/java/library/j-eaed4/index.html]
-(http://www.ibm.com/developerworks/java/library/j-eaed4/index.html)
-    * [http://www.objectmentor.com/resources/articles/srp.pdf](http://www.objectmentor.com/resources/articles/srp.pdf)
-    * [http://www.artima.com/lejava/articles/designprinciples.html](http://www.artima.com/lejava/articles/designprinciples.html)
-  * suunnittelumallit    
-    * [http://www.oodesign.com/strategy-pattern.html](http://www.oodesign.com/strategy-pattern.html)
-    * [http://sourcemaking.com/design_patterns/strategy](http://sourcemaking.com/design_patterns/strategy)
-    * [http://www.oodesign.com/command-pattern.html](http://www.oodesign.com/command-pattern.html)
-    * [http://sourcemaking.com/design_patterns/command](http://sourcemaking.com/design_patterns/command)
-    * [http://www.oodesign.com/template-method-pattern.html](http://www.oodesign.com/template-method-pattern.html)
-    * [http://www.netobjectives.com/PatternRepository/index.php?title=TheTemplateMethodPattern](http://www.netobjectives.com/PatternRepository/index.php?title=TheTemplateMethodPattern)
+  * http://martinfowler.com/articles/designDead.html
+  * http://www.ibm.com/developerworks/java/library/j-eaed4/index.html
+  * http://www.artima.com/lejava/articles/designprinciples.html
+  * http://www.infoq.com/articles/ddd-evolving-architecture
+  * <http://www.infoq.com/articles/ddd-evolving-architecture>
+  * <http://martinfowler.com/eaaCatalog/serviceLayer.html>
 
 ### Laskarit 4
 
@@ -229,13 +216,22 @@ Lisätietoa miniprojektista
 ### luento 9: ma 27.11. CK112 klo 12-14
 
 * aiheet
-  * ohjelmiston suunnittelu osa 2
-    * suunnittelumalleja: dekoraattori, komposiitti, proxy, adapteri, fasaadi, MVC, observer
-    * domain driven design
-    * DSL
+  * lean-ohjelmistotuotanto
+  * ketterä ohjelmistotuotannon skaalaaminen  
 * [kalvot](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento9.pdf?raw=true)
-* [kalvoihin liittyvä koodi](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/web/luento9.md)
 * taustamateriaalia
+  * tbc
+
+### suunnittelumalleihin liittyvä itseopiskelumateriaali
+
+* https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/web/suunnittelumallit.md
+* taustamateriaalia 
+  * [http://www.oodesign.com/strategy-pattern.html](http://www.oodesign.com/strategy-pattern.html)
+  * [http://sourcemaking.com/design_patterns/strategy](http://sourcemaking.com/design_patterns/strategy)
+  * [http://www.oodesign.com/command-pattern.html](http://www.oodesign.com/command-pattern.html)
+  * [http://sourcemaking.com/design_patterns/command](http://sourcemaking.com/design_patterns/command)
+  * [http://www.oodesign.com/template-method-pattern.html](http://www.oodesign.com/template-method-pattern.html)
+  * [http://www.netobjectives.com/PatternRepository/index.php?title=TheTemplateMethodPattern](http://www.netobjectives.com/PatternRepository/index.php?title=TheTemplateMethodPattern)
   * [http://sourcemaking.com/design_patterns/decorator](http://sourcemaking.com/design_patterns/decorator)
   * [http://sourcemaking.com/design_patterns/builder](http://sourcemaking.com/design_patterns/builder)
   * [http://martinfowler.com/bliki/FluentInterface.html](http://martinfowler.com/bliki/FluentInterface.html)
@@ -243,9 +239,6 @@ Lisätietoa miniprojektista
   * [http://sourcemaking.com/design_patterns/composite](http://sourcemaking.com/design_patterns/composite)
   * [http://sourcemaking.com/design_patterns/proxy](http://sourcemaking.com/design_patterns/proxy)
   * [http://sourcemaking.com/design_patterns/adapter](http://sourcemaking.com/design_patterns/adapter)
-  * [http://www.infoq.com/articles/ddd-evolving-architecture](http://www.infoq.com/articles/ddd-evolving-architecture)
-  * <http://www.infoq.com/articles/ddd-evolving-architecture>
-  * <http://martinfowler.com/eaaCatalog/serviceLayer.html>
   * <http://sourcemaking.com/design_patterns/facade>
   * <http://sourcemaking.com/design_patterns/observer>
 
