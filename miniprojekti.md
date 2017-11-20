@@ -1,11 +1,8 @@
 ## Ajankohtaista
 
-* Miniprojektien aloitustilaisuudet ovat 
-  * ma 13.11. 12.30-14 B119 
-  * ti 14.11. 12-14 B120 
-  * to 16.11. 16-18 B120 
-
-* _Osallistu yhteen tilaisuuteen_. Paikalla oltava alusta loppuun. Jos olet jo muodostanut miniprojektiryhmän, kaikkien ryhmäläisten tulee osallistua samaan tilaisuuteen.
+* Miniprojektien asiakastapaamisten sijainnit:
+  * Ti, to ja pe ryhmät salissa A319
+  * Keskiviikon ryhmät neuvotteluhuoneessa A118
 
 ## Johdanto
 
