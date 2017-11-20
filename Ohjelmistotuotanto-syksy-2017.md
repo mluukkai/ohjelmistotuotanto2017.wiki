@@ -170,7 +170,6 @@ Lisätietoa miniprojektista
 *  https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojekti
 
 
-
 ## Viikko 4
 
 ### luento 7: ma 20.11. CK112 klo 16-18
@@ -190,6 +189,7 @@ Lisätietoa miniprojektista
 ### luento 8: ti 21.11. CK112 klo 12-14
 
 * aiheet
+  * kerrosarkkitehtuuri, mikropalveluarkkitehtuuri
   * arkkitehtuuri ketterissä menetelmissä
   * ohjelmiston suunnittelu 
     * oliosuunnittelun periaatteita
