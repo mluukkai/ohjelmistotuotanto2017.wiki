@@ -11,11 +11,12 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 **Kurssin opetusjärjestelyt ja arvosteluperusteet** on kuvattu tarkemmin [luennon 1 kalvoilta](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento1.pdf?raw=true)
 
 ## Ajankohtaista
+* Viikon 5 luento ainoa pidetään ennakkotiedoista poiketen maanantain sijaan **tiistaina 28.11. klo 12-14 CK112**
 * Tietoa [miniprojekteista](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojekti) 
   *  varaa miniprojektille aikaa 6h/viikossa (+asiakastapaamisiin menevä aika)
 * Apua tehtävien tekoon telegramin lisksi _ohtupajassa_
   * paja to ja pe klo 14-16 salissa B221
-* kurssilla on [Telegram](https://telegram.org/) kanava [https://telegram.me/ohjelmistotuotanto](https://telegram.me/ohjelmistotuotanto) joka sillataan (kurssin ensimmäisen viikon aikana) irc-kanavalle *#ohtu2017* 
+* kurssilla on [Telegram](https://telegram.org/) kanava [https://telegram.me/ohjelmistotuotanto](https://telegram.me/ohjelmistotuotanto)
   * [Telegram](https://telegram.org/) on whatsappin/messengerin tyylinen ilmainen keskustelufoorumisovellus jota on mahollista käyttää selaimella, mobiililaitteilla ja windows/linux/osx-clienteillä
   *  **Huom:** kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä ja tälläisten kommenttien esittäjät poistetaan kanavalta
 
@@ -213,7 +214,7 @@ Lisätietoa miniprojektista
 
 ## Viikko 5
 
-### luento 9: ma 27.11. CK112 klo 12-14
+### luento 9: ti 28.11. CK112 klo 12-14
 
 * aiheet
   * lean-ohjelmistotuotanto
