@@ -29,7 +29,7 @@ Projekti tulee olla rekisteröity osoitteeseen https://studies.cs.helsinki.fi/oh
 
 Linkit projektin backlogeihin ja muihin dokumentteihin (ja niihin tulee olla koko maailmalla lukuoikeus), ja travisiin tulee laittaa projektin githubin README:hen!
 
-### Täysiin pisteisiin (2.5p) vaaditaan:
+### pisteitä kertyy seuraavista asioista
 
 * (0.5p) product backlog 
   * backlog on DEEP (storyjä ei tarvitse estimoida)
