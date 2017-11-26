@@ -236,21 +236,11 @@ Lisätietoa miniprojektista
 
 * https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/web/oliosuunnittelu.md
 * taustamateriaalia 
-  * [http://www.oodesign.com/strategy-pattern.html](http://www.oodesign.com/strategy-pattern.html)
-  * [http://sourcemaking.com/design_patterns/strategy](http://sourcemaking.com/design_patterns/strategy)
-  * [http://www.oodesign.com/command-pattern.html](http://www.oodesign.com/command-pattern.html)
-  * [http://sourcemaking.com/design_patterns/command](http://sourcemaking.com/design_patterns/command)
-  * [http://www.oodesign.com/template-method-pattern.html](http://www.oodesign.com/template-method-pattern.html)
-  * [http://www.netobjectives.com/PatternRepository/index.php?title=TheTemplateMethodPattern](http://www.netobjectives.com/PatternRepository/index.php?title=TheTemplateMethodPattern)
-  * [http://sourcemaking.com/design_patterns/decorator](http://sourcemaking.com/design_patterns/decorator)
-  * [http://sourcemaking.com/design_patterns/builder](http://sourcemaking.com/design_patterns/builder)
-  * [http://martinfowler.com/bliki/FluentInterface.html](http://martinfowler.com/bliki/FluentInterface.html)
-  * [http://www.infoq.com/articles/internal-dsls-java](http://www.infoq.com/articles/internal-dsls-java)
-  * [http://sourcemaking.com/design_patterns/composite](http://sourcemaking.com/design_patterns/composite)
-  * [http://sourcemaking.com/design_patterns/proxy](http://sourcemaking.com/design_patterns/proxy)
-  * [http://sourcemaking.com/design_patterns/adapter](http://sourcemaking.com/design_patterns/adapter)
-  * <http://sourcemaking.com/design_patterns/facade>
-  * <http://sourcemaking.com/design_patterns/observer>
+  * http://www.oodesign.com
+  * http://sourcemaking.com/design_patterns
+  * http://www.netobjectives.com/PatternRepository
+  * http://martinfowler.com/bliki/FluentInterface.html
+  * http://www.infoq.com/articles/internal-dsls-java
 
 ### Laskarit 5
 
@@ -273,6 +263,7 @@ Lisätietoa miniprojektista
 * taustamateriaalia
   * https://less.works/less/framework/introduction.html
   * https://www.scaledagile.com/resources/safe-whitepaper/
+  * http://gosei.fi/blog/less-safe-comparison/
   * [Survey on agile and lean usage in Finnish software industry](http://dl.acm.org/citation.cfm?id=2372251.2372275&coll=DL&dl=GUIDE)
 
 ### suunnittelumalleihin liittyvä itseopiskelumateriaali
