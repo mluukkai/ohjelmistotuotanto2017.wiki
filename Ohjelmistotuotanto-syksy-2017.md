@@ -219,15 +219,27 @@ Lisätietoa miniprojektista
 ### luento 9: ti 28.11. CK112 klo 12-14
 
 * aiheet
+  * ohjelmiston suunnittelu osa 2
+    * tekninen velka
+    * koodinhajut
+    * refaktorointi
   * lean-ohjelmistotuotanto
-  * ketterä ohjelmistotuotannon skaalaaminen  
+
 * [kalvot](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento9.pdf?raw=true)
 * taustamateriaalia
-  * tbc
+  * http://www.infoq.com/articles/technical-debt-levison
+  * http://blogs.construx.com/blogs/stevemcc/archive/2007/11/01/technical-debt-2.aspx
+  * http://martinfowler.com/bliki/TechnicalDebtQuadrant.html
+  * http://sourcemaking.com/refactoring/bad-smells-in-code
+  * http://c2.com/xp/CodeSmell.html
+  * http://wiki.java.net/bin/view/People/SmellsToRefactorings
+  * http://www.codinghorror.com/blog/2006/05/code-smells.html
+  * http://sourcemaking.com/refactoring
+  * http://www.leanprimer.com/downloads/lean_primer.pdf
 
 ### suunnittelumalleihin liittyvä itseopiskelumateriaali
 
-* https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/web/suunnittelumallit.md
+* https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/web/oliosuunnittelu.md
 * taustamateriaalia 
   * [http://www.oodesign.com/strategy-pattern.html](http://www.oodesign.com/strategy-pattern.html)
   * [http://sourcemaking.com/design_patterns/strategy](http://sourcemaking.com/design_patterns/strategy)
@@ -256,22 +268,18 @@ Lisätietoa miniprojektista
 ### luento 10: ma 4.12. CK112 klo 12-14
 
 * aiheet
-  * ohjelmiston suunnittelu osa 3
-    * koodinhajut
-    * refaktorointi
+
   * käytetäänkö ketteriä menetelmiä ja toimivatko ne?
+  * ketterä ohjelmistotuotannon skaalaaminen  
   * katsaus kokeen kannalta tärkeimpiin asioihin
 * [kalvot](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento10.pdf?raw=true)
+
 * taustamateriaalia
-  * [http://www.infoq.com/articles/technical-debt-levison](http://www.infoq.com/articles/technical-debt-levison)
-  * [http://blogs.construx.com/blogs/stevemcc/archive/2007/11/01/technical-debt-2.aspx](http://blogs.construx.com/blogs/stevemcc/archive/2007/11/01/technical-debt-2.aspx)
-  * <http://martinfowler.com/bliki/TechnicalDebtQuadrant.html>
-  * [http://sourcemaking.com/refactoring/bad-smells-in-code](http://sourcemaking.com/refactoring/bad-smells-in-code)
-  * [http://c2.com/xp/CodeSmell.html](http://c2.com/xp/CodeSmell.html)
-  * [http://wiki.java.net/bin/view/People/SmellsToRefactorings](http://wiki.java.net/bin/view/People/SmellsToRefactorings)
-  * [http://www.codinghorror.com/blog/2006/05/code-smells.html](http://www.codinghorror.com/blog/2006/05/code-smells.html)
-  * [http://sourcemaking.com/refactoring](http://sourcemaking.com/refactoring)
   * [Survey on agile and lean usage in Finnish software industry](http://dl.acm.org/citation.cfm?id=2372251.2372275&coll=DL&dl=GUIDE)
+
+### suunnittelumalleihin liittyvä itseopiskelumateriaali
+
+* https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/web/oliosuunnittelu.md
 
 ### Laskarit 6
 
