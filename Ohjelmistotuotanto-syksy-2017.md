@@ -230,7 +230,6 @@ Lisätietoa miniprojektista
   * http://www.infoq.com/articles/technical-debt-levison
   * http://martinfowler.com/bliki/TechnicalDebtQuadrant.html
   * http://sourcemaking.com/refactoring/bad-smells-in-code
-  * http://c2.com/xp/CodeSmell.html
   * http://www.codinghorror.com/blog/2006/05/code-smells.html
   * http://sourcemaking.com/refactoring
   * http://www.leanprimer.com/downloads/lean_primer.pdf
