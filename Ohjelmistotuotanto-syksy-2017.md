@@ -263,13 +263,16 @@ Lisätietoa miniprojektista
 ### luento 10: ma 4.12. CK112 klo 12-14
 
 * aiheet
-
+  * ketterä ohjelmistotuotannon skaalaaminen
+    * Scrum of Scrums
+    * SAFe ja LeSS 
   * käytetäänkö ketteriä menetelmiä ja toimivatko ne?
-  * ketterä ohjelmistotuotannon skaalaaminen  
   * katsaus kokeen kannalta tärkeimpiin asioihin
 * [kalvot](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento10.pdf?raw=true)
 
 * taustamateriaalia
+  * https://less.works/less/framework/introduction.html
+  * https://www.scaledagile.com/resources/safe-whitepaper/
   * [Survey on agile and lean usage in Finnish software industry](http://dl.acm.org/citation.cfm?id=2372251.2372275&coll=DL&dl=GUIDE)
 
 ### suunnittelumalleihin liittyvä itseopiskelumateriaali
