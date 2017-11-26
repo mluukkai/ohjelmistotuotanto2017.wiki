@@ -228,11 +228,9 @@ Lisätietoa miniprojektista
 * [kalvot](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento9.pdf?raw=true)
 * taustamateriaalia
   * http://www.infoq.com/articles/technical-debt-levison
-  * http://blogs.construx.com/blogs/stevemcc/archive/2007/11/01/technical-debt-2.aspx
   * http://martinfowler.com/bliki/TechnicalDebtQuadrant.html
   * http://sourcemaking.com/refactoring/bad-smells-in-code
   * http://c2.com/xp/CodeSmell.html
-  * http://wiki.java.net/bin/view/People/SmellsToRefactorings
   * http://www.codinghorror.com/blog/2006/05/code-smells.html
   * http://sourcemaking.com/refactoring
   * http://www.leanprimer.com/downloads/lean_primer.pdf
