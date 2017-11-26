@@ -11,11 +11,9 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 **Kurssin opetusjärjestelyt ja arvosteluperusteet** on kuvattu tarkemmin [luennon 1 kalvoilta](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento1.pdf?raw=true)
 
 ## Ajankohtaista
-* miniprojektien asiakastapaamisten ajat ja paikat näet [tehtäväpalautussovelluksen](https://studies.cs.helsinki.fi/ohtustats) miniprojektisivulta
-  * kaikien ryhmien salit eivät ole vielä näkyvillä, tiistain ryhmien sali on A319
 * Viikon 5 luento ainoa pidetään ennakkotiedoista poiketen maanantain sijaan **tiistaina 28.11. klo 12-14 CK112**
+* miniprojektien asiakastapaamisten ajat ja paikat näet [tehtäväpalautussovelluksen](https://studies.cs.helsinki.fi/ohtustats) miniprojektisivulta
 * Tietoa [miniprojekteista](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojekti) 
-  *  varaa miniprojektille aikaa 6h/viikossa (+asiakastapaamisiin menevä aika)
 * Apua tehtävien tekoon telegramin lisksi _ohtupajassa_
   * paja to ja pe klo 14-16 salissa B221
 * kurssilla on [Telegram](https://telegram.org/) kanava [https://telegram.me/ohjelmistotuotanto](https://telegram.me/ohjelmistotuotanto)
