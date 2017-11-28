@@ -1,8 +1,14 @@
 ## Ajankohtaista
 
-* Miniprojektien asiakastapaamisten sijainnit:
-  * Ti, to ja pe ryhmät salissa A319
-  * Keskiviikon ryhmät neuvotteluhuoneessa A118
+* miniprojektien asiakastapaamisten ajat ja paikat näet [tehtäväpalautussovelluksen](https://studies.cs.helsinki.fi/ohtustats) miniprojektisivulta
+* miniprojektin loppudemot (samalla sprintin 4 demo)
+  * jokainen ryhmä osallistuu yhteen noin 2 h kestoiseen demotilaisuuteen
+  * tilaisuuksia järjestetään kaksi:
+    * ti 12.12. 12-14 sali Physicum D101
+    * to 14.12. 16-18 sali CK112
+  * jokaisen ryhmän tulee varata oma demoaikansa [täällä](https://docs.google.com/document/d/1qgU6ZnBXsnou339QpznZpsUdXJkMOwBWiee7YNqDDW0/edit?usp=sharing)
+  * erillistä asiakaspalaveria ei sprintin 4 päätteeksi enää järjestetä!
+
 
 ## Johdanto
 
@@ -75,8 +81,8 @@
 * Sprint 4 demot (=loppudemot)
   * jokainen ryhmä osallistuu yhteen noin 2 h kestoiseen demotilaisuuteen
   * tilaisuuksia järjestetään kaksi:
-    * ti 12.12. 12-14 _sali ilmoitetaan myöhemmin_ 
-    * to 14.12. 16-18 _sali ilmoitetaan myöhemmin_
+    * ti 12.12. 12-14 sali Physicum D101
+    * to 14.12. 16-18 sali CK112
   * ryhmän tulee varata oma demoaikansa [täällä](https://docs.google.com/document/d/1qgU6ZnBXsnou339QpznZpsUdXJkMOwBWiee7YNqDDW0/edit?usp=sharing)
 
 ## Toteutettava ohjelmisto
