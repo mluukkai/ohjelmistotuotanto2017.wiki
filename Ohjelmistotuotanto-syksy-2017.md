@@ -14,8 +14,8 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 * miniprojektin loppudemot (samalla sprintin 4 demo)
   * jokainen ryhmä osallistuu yhteen noin 2 h kestoiseen demotilaisuuteen
   * tilaisuuksia järjestetään kaksi:
-    * ti 12.12. 12-14 sali ilmoitetaan myöhemmin
-    * to 14.12. 16-18 sali ilmoitetaan myöhemmin
+    * ti 12.12. 12-14 sali Physicum D101
+    * to 14.12. 16-18 sali CK112
   * jokaisen ryhmän tulee varata oma demoaikansa [täällä](https://docs.google.com/document/d/1qgU6ZnBXsnou339QpznZpsUdXJkMOwBWiee7YNqDDW0/edit?usp=sharing)
   * erillistä asiakaspalaveria ei sprintin 4 päätteeksi enää järjestetä!
 * miniprojektien asiakastapaamisten ajat ja paikat näet [tehtäväpalautussovelluksen](https://studies.cs.helsinki.fi/ohtustats) miniprojektisivulta
@@ -295,8 +295,8 @@ Lisätietoa miniprojektista
 
 * jokainen ryhmä osallistuu yhteen noin 2 h kestoiseen demotilaisuuteen
 * tilaisuuksia järjestetään kaksi:
-  * ti 12.12. 12-14 sali ilmoitetaan myöhemmin
-  * to 14.12. 16-18 sali ilmoitetaan myöhemmin
+  * ti 12.12. 12-14 sali Physicum D101n
+  * to 14.12. 16-18 sali CK112
 * jokaisen ryhmän tulee varata oma demoaikansa [täällä](https://docs.google.com/document/d/1qgU6ZnBXsnou339QpznZpsUdXJkMOwBWiee7YNqDDW0/edit?usp=sharing)
 
 
