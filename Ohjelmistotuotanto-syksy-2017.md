@@ -11,7 +11,13 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 **Kurssin opetusjärjestelyt ja arvosteluperusteet** on kuvattu tarkemmin [luennon 1 kalvoilta](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento1.pdf?raw=true)
 
 ## Ajankohtaista
-* Viikon 5 luento ainoa pidetään ennakkotiedoista poiketen maanantain sijaan **tiistaina 28.11. klo 12-14 CK112**
+* miniprojektin loppudemot (samalla sprintin 4 demo)
+  * jokainen ryhmä osallistuu yhteen noin 2 h kestoiseen demotilaisuuteen
+  * tilaisuuksia järjestetään kaksi:
+    * ti 12.12. 12-14 sali ilmoitetaan myöhemmin
+    * to 14.12. 16-18 sali ilmoitetaan myöhemmin
+  * jokaisen ryhmän tulee varata oma demoaikansa [täällä](https://docs.google.com/document/d/1qgU6ZnBXsnou339QpznZpsUdXJkMOwBWiee7YNqDDW0/edit?usp=sharing)
+  * erillistä asiakaspalaveria ei sprintin 4 päätteeksi enää järjestetä!
 * miniprojektien asiakastapaamisten ajat ja paikat näet [tehtäväpalautussovelluksen](https://studies.cs.helsinki.fi/ohtustats) miniprojektisivulta
 * Tietoa [miniprojekteista](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojekti) 
 * Apua tehtävien tekoon telegramin lisksi _ohtupajassa_
@@ -285,10 +291,14 @@ Lisätietoa miniprojektista
 
 * [tehtävät](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/laskarit/7.md) deadline sunnuntaina 17.5. klo 23.59
 
-### miniprojekti, loppudemot
+### miniprojekti, loppudemot (samalla sprintin 4 demo)
 
-* Sprint 4 demot (=loppudemot)
-  * ks. tiedot [miniprojektin sivulta](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojekti#viikko-7-11-1712)
+* jokainen ryhmä osallistuu yhteen noin 2 h kestoiseen demotilaisuuteen
+* tilaisuuksia järjestetään kaksi:
+  * ti 12.12. 12-14 sali ilmoitetaan myöhemmin
+  * to 14.12. 16-18 sali ilmoitetaan myöhemmin
+* jokaisen ryhmän tulee varata oma demoaikansa [täällä](https://docs.google.com/document/d/1qgU6ZnBXsnou339QpznZpsUdXJkMOwBWiee7YNqDDW0/edit?usp=sharing)
+
 
 ## kurssikoe
 
