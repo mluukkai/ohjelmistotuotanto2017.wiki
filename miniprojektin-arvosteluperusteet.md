@@ -80,6 +80,28 @@ Sprintin maksimi on 2.5 pistettä.
 * (0.25p) toimiva, demossa näytettävä versio on _tagatty_ (tagilla sprintti2) ja siitä on luotu GitHubiin [release](https://help.github.com/articles/creating-releases/). 
   * Jos kyseessä on konsolisovellus, releaseen liitetään projektin ajettava jar-tiedosto
 
+## Sprintin 3 arvosteluperusteet
+
+Samat vaatimukset kuin viime viikolla, mutta muutama lisävaatimus ja huomio:
+
+Jaossa on 2.5 kurssipistettä. Pisteytys jakautuu seuraavasti:
+* (1p) Prosessi (backlogit, työ etenee tasaisesti, release) 1p
+  * Kaikki asiakkaan esittämät vaatimukset löytyvät backlogilta (Epics, User Stories, Acceptance criterias)
+  * Product backlogissa jokaisesta storystä linkki cucumber-hyväksymiskriteereihin
+  * Asiakkaalle demottavan sovellusversion mukainen release tehty githubiin
+  * Jos sovellus suoritetaan komentoriviltä, tulee käynnistysohjeen kertoa mistä löytyy ohjelman uusimman version _jar_-tiedosto 
+  * Jos kyse web-sovelluksesta, riittää sovelluksen osoite
+* (1p) Koodi, käytänteet, testaus ja jatkuva integraatio
+  * Sovellus on tuotannossa. Master branch = tuotanto. Pushaus masteriin ei saa rikkoa testejä.
+  * Testauskattavuus riittävällä tasolla
+  * Hyväksymiskriteerit kattavasti testattu - huom. validoinnit!
+  * Linkki testikattavuusraporttiin
+* (0.25p) Asiakkaan toivoma toiminnallisuus
+* (0.25p) Demoon valmistauduttu hyvin
+  * Demon pitäjä sovittu etukäteen
+  * Demot esittelevät sprinttiin valitut User Storyt hyväksymiskriteereineen
+  * Testidatassa _asdfasdf, 1234, matti meikäläinen_ jne. puppudata kielletty
+
 
 ## varmista, että commitisi näkyvät githubissa oikein
 
