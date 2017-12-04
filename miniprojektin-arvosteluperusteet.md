@@ -103,6 +103,18 @@ Jaossa on 2.5 kurssipistettä. Pisteytys jakautuu seuraavasti:
   * Demot esittelevät sprinttiin valitut User Storyt hyväksymiskriteereineen
   * Testidatassa _asdfasdf, 1234, matti meikäläinen_ jne. puppudata kielletty
 
+## Sprintin 4 arvosteluperusteet
+
+* Tiimin ilmoittauduttava loppudemoon!
+* (0,5p) Prosessi (backlogit, työ etenee tasaisesti, release)
+  * _samat vaatimukset kuin viime viikolla_
+* (0,75p) Koodi, käytänteet, testaus ja jatkuva integraatio
+  * _samat vaatimukset kuin viime viikolla_
+* (0.75p) Koodin sisäinen laatu
+  * Luennolla 8 käsitellyt laatuattribuutit eli
+  * kapselointi, koheesio, riippuvuuksien vähäisyys, toisteettomuus, testattavuus, selkeys
+* (0.5p) Demoon valmistauduttu hyvin
+  * _samat vaatimukset kuin viime viikolla_
 
 ## varmista, että commitisi näkyvät githubissa oikein
 
