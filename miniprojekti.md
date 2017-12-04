@@ -75,6 +75,7 @@
 
 * Sprintin 3 demo ja sprintin 4 suunnittelu 
 * [Asiakastapaamisten aikataulu](https://docs.google.com/document/d/1AZ95kE5PL5HmH3YYUgcY1SXuhrDzOfwzwwd1EdMGH7A/edit?usp=sharin) (Sama kuin sprintissä 1)
+* Ilmoittaudu loppudemoon!
 
 ### viikko 7 (11.-17.12.)
 
