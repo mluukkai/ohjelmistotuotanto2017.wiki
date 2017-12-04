@@ -11,7 +11,7 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 **Kurssin opetusjärjestelyt ja arvosteluperusteet** on kuvattu tarkemmin [luennon 1 kalvoilta](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento1.pdf?raw=true)
 
 ## Ajankohtaista
-* maanantaina 4.12. luennon jälkipuoliskolla [Petri Myllys](http://petrimyllys.fi) [Reaktor](https://www.reaktor.com)ilta puhuu vielä määrittelemättömästä, kurssin aihepiiriin liittyvästä ajankohtaisesta aiheesta
+* [Esimerkkiratkaisuja viikon 5 refaktorointitehtäviin](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/web/refaktorointia.md)
 * miniprojektin loppudemot (samalla sprintin 4 demo)
   * jokainen ryhmä osallistuu yhteen noin 2 h kestoiseen demotilaisuuteen
   * tilaisuuksia järjestetään kaksi:
