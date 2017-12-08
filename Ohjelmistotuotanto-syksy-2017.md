@@ -11,6 +11,7 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 **Kurssin opetusjärjestelyt ja arvosteluperusteet** on kuvattu tarkemmin [luennon 1 kalvoilta](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento1.pdf?raw=true)
 
 ## Ajankohtaista
+* Viimeisellä viikolla paja ainoastaan perjantaina (klo 14-16 B221)
 * Luennon [10](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento10.pdf?raw=true) kalvojen loppupäässä ohjeita kokeeseen valmistautumiseen
 * [Esimerkkiratkaisuja viikon 5 refaktorointitehtäviin](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/web/refaktorointia.md)
 * miniprojektin loppudemot (samalla sprintin 4 demo)
@@ -22,8 +23,6 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
   * erillistä asiakaspalaveria ei sprintin 4 päätteeksi enää järjestetä!
 * miniprojektien asiakastapaamisten ajat ja paikat näet [tehtäväpalautussovelluksen](https://studies.cs.helsinki.fi/ohtustats) miniprojektisivulta
 * Tietoa [miniprojekteista](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojekti) 
-* Apua tehtävien tekoon telegramin lisksi _ohtupajassa_
-  * paja to ja pe klo 14-16 salissa B221
 * kurssilla on [Telegram](https://telegram.org/) kanava [https://telegram.me/ohjelmistotuotanto](https://telegram.me/ohjelmistotuotanto)
   * [Telegram](https://telegram.org/) on whatsappin/messengerin tyylinen ilmainen keskustelufoorumisovellus jota on mahollista käyttää selaimella, mobiililaitteilla ja windows/linux/osx-clienteillä
   *  **Huom:** kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä ja tälläisten kommenttien esittäjät poistetaan kanavalta
