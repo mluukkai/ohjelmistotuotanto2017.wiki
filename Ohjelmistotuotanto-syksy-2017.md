@@ -11,7 +11,7 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 **Kurssin opetusjärjestelyt ja arvosteluperusteet** on kuvattu tarkemmin [luennon 1 kalvoilta](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento1.pdf?raw=true)
 
 ## Ajankohtaista
-* Viimeisellä viikolla paja ainoastaan perjantaina (klo 14-16 B221)
+* **Viimeisellä viikolla paja ainoastaan perjantaina (klo 14-16 B221)**
 * Luennon [10](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento10.pdf?raw=true) kalvojen loppupäässä ohjeita kokeeseen valmistautumiseen
 * [Esimerkkiratkaisuja viikon 5 refaktorointitehtäviin](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/web/refaktorointia.md)
 * miniprojektin loppudemot (samalla sprintin 4 demo)
