@@ -117,6 +117,28 @@ Jaossa on 2.5 kurssipistettä. Pisteytys jakautuu seuraavasti:
 * (0.5p) Demoon valmistauduttu hyvin
   * _samat vaatimukset kuin viime viikolla_
 
+## Lopputoimenpiteet
+
+
+### vertaispalaute
+
+* Arvosteluperusteiden alussa mainittu henkilökohtainen pisteytys perustuu mm. vertaispalautteeseen
+* Jokaisen ryhmäläisen tulee antaa vertaispalaute viimeistään ma 19.12. klo 23:59
+  * Vertaispalautteen antamattomuus johtaa automaattisesti jokaisesta sprintistä -1 henkilökohtaiseen pistemenetykseen
+* vertaispalautteen antaminen tapahtuu [tehtävänpalautussovelluksen](https://studies.cs.helsinki.fi/ohtustats/) miniproject-tabissa
+
+
+### Vertaispalautteen lisäksi ryhmä laatii projektin kulusta pienen raportin (noin 2 sivua)
+
+*  kerrataan jokaisen sprintin aikana kohdatut ongelmat (prosessiin-, projektityöskentelyyn- ja teknisiin asioihin liittyvät)
+* mikä sujui projektissa hyvin, mitä pitäisi parantaa seuraavaa kertaa varten
+* mitä asioita opitte, mitä asioita olisitte halunneet oppia, mikä tuntui turhalta
+* jos raportti puuttuu: -2p
+* raportti palautetaan lisäämällä raporttiin linkki projektin Githubin Readme:hen
+* raportista tulee ilmetä jokaisen projektiin osallistuneen nimi
+* **raportin deadline 22.12. klo 23.59**
+
+
 ## varmista, että commitisi näkyvät githubissa oikein
 
 Koska Githubiin tehtävien commitien määrä (ja laatu) vaikuttaa henkilökohtaisiin pisteisiin, varmista, että olet konfiguroinit email-osoitteesi gitiin ks. [lh1 tehtävä 2](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/laskarit/1.md#2-githubiin), ja että commitatessasi ryhmäsi repositorioon tunnuksesi näkyy oikein repositorion commit-listalla, ja että tunnuksesi tulee repositorion [contributors](https://github.com/mluukkai/ohjelmistotuotanto2017/graphs/contributors)-listalle.
