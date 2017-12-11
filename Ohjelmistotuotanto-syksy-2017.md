@@ -291,7 +291,7 @@ Lisätietoa miniprojektista
 
 ### Laskarit 7
 
-* [tehtävät](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/laskarit/7.md) deadline sunnuntaina 17.5. klo 23.59
+* [tehtävät](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/laskarit/7.md) deadline maanantaina 18.12. klo 23.59
 
 ### miniprojekti, loppudemot (samalla sprintin 4 demo)
 
