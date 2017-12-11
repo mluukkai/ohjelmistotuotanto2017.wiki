@@ -121,7 +121,7 @@ Jaossa on 2.5 kurssipistettä. Pisteytys jakautuu seuraavasti:
 ### vertaispalaute
 
 * Arvosteluperusteiden alussa mainittu henkilökohtainen pisteytys perustuu mm. vertaispalautteeseen
-* Jokaisen ryhmäläisen tulee antaa vertaispalaute viimeistään ma 19.12. klo 23:59
+* Jokaisen ryhmäläisen tulee antaa vertaispalaute viimeistään ma 18.12. klo 23:59
   * Vertaispalautteen antamattomuus johtaa automaattisesti jokaisesta sprintistä -1 henkilökohtaiseen pistemenetykseen
 * vertaispalautteen antaminen tapahtuu [tehtävänpalautussovelluksen](https://studies.cs.helsinki.fi/ohtustats/) miniproject-tabissa
 
