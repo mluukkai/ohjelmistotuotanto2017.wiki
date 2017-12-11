@@ -1,7 +1,5 @@
-* [ensimmäisen sprintin arvosteluperusteet](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojektin-arvosteluperusteet#ensimmäisen-sprintin-arvosteluperusteet)
-* [toisen sprintin arvosteluperusteet](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojektin-arvosteluperusteet#sprintin-2-arvosteluperusteet)
-* [kolmannen sprintin arvosteluperusteet](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojektin-arvosteluperusteet#sprintin-3-arvosteluperusteet)
 * [neljännen sprintin arvosteluperusteet](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojektin-arvosteluperusteet#sprintin-4-arvosteluperusteet)
+* [lopputoimet](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojektin-arvosteluperusteet#lopputoimenpiteet)
 
 Miniprojektista saa maksimissaan 10 kurssipistettä (laskarit 10 pistettä ja koe 20 pistettä)
 
