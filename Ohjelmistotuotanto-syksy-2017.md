@@ -16,13 +16,6 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 * **Viimeisellä viikolla paja ainoastaan perjantaina (klo 14-16 B221)**
 * Luennon [10](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento10.pdf?raw=true) kalvojen loppupäässä ohjeita kokeeseen valmistautumiseen
 * [Esimerkkiratkaisuja viikon 5 refaktorointitehtäviin](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/web/refaktorointia.md)
-* Miniprojektin loppudemot (samalla sprintin 4 demo)
-  * jokainen ryhmä osallistuu yhteen noin 2 h kestoiseen demotilaisuuteen
-  * tilaisuuksia järjestetään kaksi:
-    * ti 12.12. 12-14 sali Physicum D101
-    * to 14.12. 16-18 sali CK112
-  * jokaisen ryhmän tulee varata oma demoaikansa [täällä](https://docs.google.com/document/d/1qgU6ZnBXsnou339QpznZpsUdXJkMOwBWiee7YNqDDW0/edit?usp=sharing)
-  * erillistä asiakaspalaveria ei sprintin 4 päätteeksi enää järjestetä!
 * Tietoa [miniprojekteista](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojekti) 
 * Kurssilla on [Telegram](https://telegram.org/) kanava [https://telegram.me/ohjelmistotuotanto](https://telegram.me/ohjelmistotuotanto)
   * [Telegram](https://telegram.org/) on whatsappin/messengerin tyylinen ilmainen keskustelufoorumisovellus jota on mahollista käyttää selaimella, mobiililaitteilla ja windows/linux/osx-clienteillä
