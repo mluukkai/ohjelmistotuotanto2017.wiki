@@ -18,6 +18,8 @@ lorem ipsum
 
 ## Tehtävä 2
 
+Tehtävän arvioinut Aleksi Mustonen. Omasta arvioinnista voi tarvittaessa kysyä [aleksi.e.mustonen@helsinki.fi]
+
 ## Tehtävä 3
 
 ## Tehtävä 4
