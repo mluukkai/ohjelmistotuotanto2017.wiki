@@ -12,11 +12,11 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 
 ## Ajankohtaista
 * [kokeen](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/web/koe181217.pdf?raw=true) tehtävien 1 ja 2 [pisteet](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/web/koe12.pdf?raw=true)
+  * [mallivastauksia ja arvosteluperusteita](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/Tentin-mallivastaus-ja-arvosteluperusteet)
+  * tehtävien 3 ja 4 arvostelu valmistuu vuoden 2017 viimeisten päivien aikana
 * [viikon 6 QueryBuilder-tehtävän esimerkkivastaus ](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/web/querybuilder.md)
-* **Viimeisellä viikolla paja ainoastaan perjantaina (klo 14-16 B221)**
 * Luennon [10](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento10.pdf?raw=true) kalvojen loppupäässä ohjeita kokeeseen valmistautumiseen
 * [Esimerkkiratkaisuja viikon 5 refaktorointitehtäviin](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/web/refaktorointia.md)
-* Tietoa [miniprojekteista](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojekti) 
 * Kurssilla on [Telegram](https://telegram.org/) kanava [https://telegram.me/ohjelmistotuotanto](https://telegram.me/ohjelmistotuotanto)
   * [Telegram](https://telegram.org/) on whatsappin/messengerin tyylinen ilmainen keskustelufoorumisovellus jota on mahollista käyttää selaimella, mobiililaitteilla ja windows/linux/osx-clienteillä
   *  **Huom:** kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä ja tälläisten kommenttien esittäjät poistetaan kanavalta
