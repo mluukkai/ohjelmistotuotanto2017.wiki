@@ -45,7 +45,7 @@ uusien storyjen tulisi olla, eli minkälainen on hyvä user story?**
 
 ## Tehtävä 2
 
-Tehtävän arvioinut Aleksi Mustonen. Omasta arvioinnista voi tarvittaessa kysyä [aleksi.e.mustonen@helsinki.fi](aleksi.e.mustonen@helsinki.fi)
+Tehtävän arvioinut Aleksi Mustonen. Omasta arvioinnista voi tarvittaessa kysyä [aleksi.e.mustonen@helsinki.fi](aleksi.e.mustonen@helsinki.fi) tai [telegrammissa](https://t.me/mustonea).
 
 **2a) (2p) Ohjelmistojen laadunhallintaan liittyen puhutaan joskus katselmoinneista. Mitä käsitteellä tarkoitetaan? Minkälaisia katselmoinnin muotoja ketterässä ohjelmistotuotannossa sovelletaan?**
 
@@ -97,6 +97,22 @@ Esimerkki 1p vastauksesta:
 > Deployment pipeline kuvaa koodin kulkemista sovelluskehittäjän koneelta tuotantoympäristöön eri vaiheiden läpi. Tämä pipeline pyritään automatisoimaan mahdollisimman pitkälle. Deployment pipelineä käytetään tuotannon  viemiseen helpottamiseksi ja virheellisen koodin tuotantoon pääsemisen estämiseksi. 
 
 > Esimerkki deployment pipelinen toiminnasta: Kehittäjä tekee commitin, jossa on mukana automatisoidut testit. CI-palvelin (esim Travis tai Jenkins) pyrkii estämään "works on my machine" ongelman. CI-palvelin nappaa committin tapahtuessa viimeisimmän version ohjelmasta,buildaa projektin ja ajaa kaikki sille määritellyt testit. Mikäli testit menevät läpi ja buildi onnistuu voidaan koodi siirtää Staging-palvelimelle , joka on mahdollisimman lähellä oikeaa tuotantopalvelinta. Myös Staging-palvelimella voidaan ajaa testejä, ja voidaan saada lisää uskoa uusimman version toimimisesta myös tuotantoympäristössä. Koodi siirretään Staging-palvelimelta tuotantopalvelimelle kun tiimi kokee sen ajankohtaiseksi.  
+
+
+**(d) (2p) Mitä tarkoitetaan käsitteillä canary release ja feature toggle/flag? Miten käsitteet liittyvät toisiinsa?**
+
+* Tehtävän arvostelu jakautui kolmeen osaan:
+  * (0,75p) Osaa selittää, mitä käsite canary release tarkoittaa
+  * (0,75p) Osaa selittää, mitä käsite feature toggle tarkoittaa 
+  * (0,5p) Osaa selittää, miten käsitteet liittyvät toisiinsa
+
+Esimerkki 2p vastauksesta: 
+
+> Canary Release on release,  jossa pieni osa käyttäjistä ohjataan sovelluksen uuteen versioon. Uudessa versiossa on  uutta toiminnallisuutta, joka tarvitsee testausta käyttäjämetriikoiden tasolla. Tämä voidaan toteuttaa esimerkiksi kahdella tuotantopalvelimella, jossa reititin ohjaa suurimman osan käyttäjistä vanhaan versioon ja pienen osan uuteen versioon. Mikäli uusi versio koetaan toimivaksi, voidaan sinne ohjata enemmän liikennettä. Mikäli uudessa versiossa on puutteita, voidaan suorittaa rollback eli palata vanhaan versioon. 
+
+> Feature togglella määritellään ehtolauseiden avulla, kenelle tietty ominaisuus on näkyvissä. Feature togglen avulla käyttäjät voidaan ohjata eri versioihin ohjelmasta. Feature togglen avulla feature-brancheja ei tarvitse käyttää, vaan featureiden näkyvyys master-branchissa määritellään koodissa. 
+
+> Feature togglen avulla voidaan tehdä Canary release käyttäen yhtä tuotantopalvelinta. Molemmat ovat tuotannossa tapahtuvaa laadunhallintaa, jossa ohjataan tietty osa käyttäjistä tiettyyn versioon sovelluksesta  ja pyritään oppimaan tuottiko uusi toiminnallisuus halutun lopputuloksen. 
 
 ## Tehtävä 3
 
