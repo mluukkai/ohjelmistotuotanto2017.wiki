@@ -47,6 +47,21 @@ uusien storyjen tulisi olla, eli minkälainen on hyvä user story?**
 
 Tehtävän arvioinut Aleksi Mustonen. Omasta arvioinnista voi tarvittaessa kysyä [aleksi.e.mustonen@helsinki.fi](aleksi.e.mustonen@helsinki.fi)
 
+**2a) (2p) Ohjelmistojen laadunhallintaan liittyen puhutaan joskus katselmoinneista. Mitä käsitteellä tarkoitetaan? Minkälaisia katselmoinnin muotoja ketterässä ohjelmistotuotannossa sovelletaan?**
+
+* Tehtävän arvostelu jakautui kahteen osaan:
+  * (1p) Mitä katselmoinnilla tarkoitetaan? 
+  * (1p) Mitä katselmoinnin muotoja ketterässä ohjelmistotuotannossa sovelletaan (2kpl)
+
+Täysiin pisteisiin riitti vastaus, jossa ensin selitetään lyhesti katselmoinnista, ja täydennetään omin sanoin kirjoitetuilla esimerkeillä katselmoinnin muodoista ketterissä menetelmissä. 
+
+Esimerkki 2p vastauksesta: 
+
+> Katselmointi on mitä tahansa projektiin liittyvien elementtien katselmointia ja niistä virheiden/ongelmien etsimistä. Koodin katselmointi on staattista eli koodia ei ajeta. Myös projektiin liittyvää dokumentaatiota voidaan katsella. Lopullisen tuotteen demoaminen lasketaan myös katselmoinniksi, sillä siinä tämänhetkistä tuotetta tarkastellaan ja etsitään parannuskohteita.
+
+> Ketterissä menetelmissä katselmointia tapahtuu koodikatselmoinnin muodossa, jossa yksi tai useampi ryhmän jäsen katselmoi lähdekoodia, ja etsii siitä parannuskohtia. Pariohjelmoinnissa navigoija tekee jatkuvaa koodin katselmointia parin kirjoittamalle koodille. Scrumissa tapahtuvassa Sprint Reviewissä katselmoidaan lopullista tuotetta ja backlogeja tiimin jäsenien ja asiakkaan toimesta.  
+
+
 ## Tehtävä 3
 
 ## Tehtävä 4
