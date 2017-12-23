@@ -50,3 +50,7 @@ Tehtävän arvioinut Aleksi Mustonen. Omasta arvioinnista voi tarvittaessa kysy�
 ## Tehtävä 3
 
 ## Tehtävä 4
+
+Tehtävä korjataan 31.12. mennessä.
+
+Tehtävän arvioi Matti Luukkainen. Omasta arvioinnista voi tarvittaessa kysyä [mluukkai@cs.helsinki.fi](mluukkai@cs.helsinki.fi) tai [telegrammissa](https://t.me/mluukkai).
