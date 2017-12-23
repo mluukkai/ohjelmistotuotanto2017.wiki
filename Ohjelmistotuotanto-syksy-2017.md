@@ -11,7 +11,7 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 **Kurssin opetusjärjestelyt ja arvosteluperusteet** on kuvattu tarkemmin [luennon 1 kalvoilta](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento1.pdf?raw=true)
 
 ## Ajankohtaista
-* miniprojektin [lopputoimenpiteet](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/miniprojektin-arvosteluperusteet#lopputoimenpiteet)
+* [kokeen](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/web/koe181217.pdf?raw=true) tehtävien 1 ja 2 [pisteet](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/web/koe12.pdf?raw=true)
 * [viikon 6 QueryBuilder-tehtävän esimerkkivastaus ](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/web/querybuilder.md)
 * **Viimeisellä viikolla paja ainoastaan perjantaina (klo 14-16 B221)**
 * Luennon [10](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento10.pdf?raw=true) kalvojen loppupäässä ohjeita kokeeseen valmistautumiseen
