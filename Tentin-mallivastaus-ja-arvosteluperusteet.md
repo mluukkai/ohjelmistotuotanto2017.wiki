@@ -76,6 +76,28 @@ Esimerkki 1p vastauksesta:
 
 > A/B testauksessa kerätään käyttäjiltä saatua dataa, ja arvioidaan tuottaako sovelluksen uusi versio halutun lopputuloksen: Esimerkikiksi viihtyykö käyttäjä sivulla pidempään, tai päätyykö hän todennäköisimmin ostamaan tuotteita jos kyseessä verkkokauppa . Käyttäjämetriikan perusteella voidaan päättää, pääsekö uusi versio isomman yleisön käyttöön vai jatketaanko vanhalla toteutuksella ja jatketaan tuotteen kehitystä toiseen suuntaan (build-measure-learn sykli) . 
 
+
+**(c) Mitä tarkoittaa viime aikoina pinnalle noussut käsite deployment pipeline?**
+
+* Tehtävän arvostelu jakautui kahteen osaan:
+  * (0,5p) Tietää mitä termi deployment pipeline tarkoittaa
+  * (0,5p) Osaa selittää, mitä osia deployment pipelineen kuuluu 
+
+  Deployment pipeline kuvaa koodin kulkemista sovelluskehittäjän koneelta tuotantoympäristöön eri vaiheiden läpi. Tämä pipeline pyritään automatisoimaan mahdollisimman pitkälle. 
+
+Tehtävän toisessa osassa vaadittiin omin sanoin selittäminen kaksi seuraavista kohdista: 
+
+* Automaattiset testit
+* CI-palvelin
+* Staging-palvelin
+* Uusimman version siirtäminen tuotanto-palvelimelle kun se koetaan tarpeelliseksi
+
+Esimerkki 1p vastauksesta: 
+
+> Deployment pipeline kuvaa koodin kulkemista sovelluskehittäjän koneelta tuotantoympäristöön eri vaiheiden läpi. Tämä pipeline pyritään automatisoimaan mahdollisimman pitkälle. Deployment pipelineä käytetään tuotannon  viemiseen helpottamiseksi ja virheellisen koodin tuotantoon pääsemisen estämiseksi. 
+
+> Esimerkki deployment pipelinen toiminnasta: Kehittäjä tekee commitin, jossa on mukana automatisoidut testit. CI-palvelin (esim Travis tai Jenkins) pyrkii estämään "works on my machine" ongelman. CI-palvelin nappaa committin tapahtuessa viimeisimmän version ohjelmasta,buildaa projektin ja ajaa kaikki sille määritellyt testit. Mikäli testit menevät läpi ja buildi onnistuu voidaan koodi siirtää Staging-palvelimelle , joka on mahdollisimman lähellä oikeaa tuotantopalvelinta. Myös Staging-palvelimella voidaan ajaa testejä, ja voidaan saada lisää uskoa uusimman version toimimisesta myös tuotantoympäristössä. Koodi siirretään Staging-palvelimelta tuotantopalvelimelle kun tiimi kokee sen ajankohtaiseksi.  
+
 ## Tehtävä 3
 
 ## Tehtävä 4
