@@ -62,6 +62,20 @@ Esimerkki 2p vastauksesta:
 > Ketterissä menetelmissä katselmointia tapahtuu koodikatselmoinnin muodossa, jossa yksi tai useampi ryhmän jäsen katselmoi lähdekoodia, ja etsii siitä parannuskohtia. Pariohjelmoinnissa navigoija tekee jatkuvaa koodin katselmointia parin kirjoittamalle koodille. Scrumissa tapahtuvassa Sprint Reviewissä katselmoidaan lopullista tuotetta ja backlogeja tiimin jäsenien ja asiakkaan toimesta.  
 
 
+**2b) (1p) Mitä tarkoitetaan A/B-testauksella? Mihin sitä käytetään?**
+
+* Tehtävän arvostelu jakautui kahteen osaan:
+  * (0,5p) Mitä tarkoitetaan A/B testauksella? 
+  * (0,5p) Mihin A/B testausta käytetään?
+
+  Pisteitä rokotettiin, mikäli A/B testaus määriteltiin ympäripyöreästi uusien toiminnallisuuden testaamiseen käytettäväksi menetelmäksi. A/B testauksella pyritään oppimaan uuden featuren toiminnallisuutta loppukäyttäjän näkökulmasta antamalla se ensin pienelle joukolle käyttäjistä.  Sillä ei etsitä bugeja uudesta featuresta tuotannossa testaamisen avulla. 
+
+Esimerkki 1p vastauksesta: 
+
+> A/B testaus on tuotannossa tapahtuvaa testausta. Uusi feature annetaan vain osalle käyttäjistä muiden jatkaessa vanhan sovelluksen version käyttämistä. Tavoitteena testata uuden toiminnallisuuden toimivuutta järjestelmässä. 
+
+> A/B testauksessa kerätään käyttäjiltä saatua dataa, ja arvioidaan tuottaako sovelluksen uusi versio halutun lopputuloksen: Esimerkikiksi viihtyykö käyttäjä sivulla pidempään, tai päätyykö hän todennäköisimmin ostamaan tuotteita jos kyseessä verkkokauppa . Käyttäjämetriikan perusteella voidaan päättää, pääsekö uusi versio isomman yleisön käyttöön vai jatketaanko vanhalla toteutuksella ja jatketaan tuotteen kehitystä toiseen suuntaan (build-measure-learn sykli) . 
+
 ## Tehtävä 3
 
 ## Tehtävä 4
