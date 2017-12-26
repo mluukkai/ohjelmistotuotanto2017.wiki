@@ -116,6 +116,74 @@ Esimerkki 2p vastauksesta:
 
 ## Tehtävä 3
 
+Tehtävän arvioinut Tuomo Torppa. Omasta arvioinnista voi tarvittaessa kysyä [tuomo.torppa@helsinki.fi](tuomo.torppa@helsinki.fi) tai [telegrammissa](https://t.me/herratuomo).
+
+Jokainen kohta 1p arvoinen
+
+**(a) Kerro mitä tarkoitetaan käsitteellä Scrum of Scrums?**
+
+* Arvostelu:
+  * 0.5p Määritelmä
+  * 0.5p Scrum Scrums käytännössä
+
+Esimerkkivastaus:
+
+> Scrum of Scrums viittaa tapoihin skaalata Scrumia isommassa organisaatiosta, jossa monta Scrum-tiimiä työskentelee saman tuotteen parissa.
+
+> Scrum of Scrumsin mukaan tiimien välisestä kommunikaatiosta tulisi vastata koordinoiva tiimi, johon kuuluu esim. yksi tai useampi jäsen jokaisesta tuotteeseen liittyvästä Scrum-tiimistä. Tiimiä edustamassa on usein Scrum master, mutta joskus esim. lead-devaaja on tarpeen. 
+
+**(b) Mitä tarkoitetaan käsitteellä DevOps? Miksi DevOps:ia pidetään hyvänä asiana?**
+
+* Arvostelu:
+  * 0.5p DevOpsin määritelmä
+  * 0.5p DevOpsin positiivisia vaikutuksia 
+    * Continuoys deploymentin, itseorganisoituvuuden, cross functionalisen tiimitoiminnan, DoDin mukaisen jatkuvan kehityksen mahdollistaminen, tuotannossaa testaaminen ja operoiminen
+
+Esimerkkivastaus:
+
+> DevOpsin ajatus on ohjelmistokehittäjien (debelopers, Dev) ja ylläpidon (operations, Ops) tiiviistä yhteisestä työskentelystä, esim sisällyttäen Scrum-tiimiin myös ylläpidon edustajia. DevOps on pohjimmiltaan suunnannäyttäjä työskentelymetodeille ja määrittelee tiimirakenteita sekä asioiden hallintoa ja sallimista tavoin, joiden on määrä helpottaa jatkuvaa kehitystä taata koodin tuotantoon päätyminen. Tärkeää ei siis ole itse tiimin ja työskentelyn muoto, vaan ohjelmistokehittäjien sekä ylläpidon yhteistyön mentaliteetti.
+
+> DevOps mahdollistaa continuous deploymentin, jos tuotantoon siirtäminen löytyy tiimin ulkopuolelta ylläpidosta, on ohjelmistotiimin mahdotonta saada toiminnallisuuksia valmistettua DoDin mukaisesti tuotantoon itseorganisoituvasti. DevOps mahdollistaa ketterän tiimin uusien toiminnallisuuksien nopeam tuomisen tuotantoympäristöön asti ja jopa niiden testaamisen ja operoimisen tuotannossa
+
+**(c) Mitä tarkoitetaan trunk based developmentilla? Mitä hyötyä sen soveltamisesta on?**
+
+* Arvostelu:
+  * 0.5p Määritelmä
+  * 0.5p Saavuttavat edut
+    * Feature togglejen helpotus, pienet muutokset mergetään välittömästä tuotantoon, koodi ei jää feature branchien taakse piiloon, välttyminen integraatiohelvetiltä
+
+
+>Trunk Based Developmentia seuratessa pitkäikäisiä feature brancheja ei käytetä ollenkaan, vaan kaikki muutokset tehdään suoraan pääkehityshaaran (esim. master), josta käytetään nimitystä trunk. Trunk Based Developmentia käyteteään feature togglejen kanssa usein, sillä puolivalmiitakin testattavia ominaisuuksia pystytään näin helposti kehittää suoraa päähaaraan.
+
+> Trunk Based Development tukee hyvin feature togglejen kokeilemista, silä pienet muutokset mergetään välittömästä tuotantoon. Koodi ei jää feature branchien taakse piiloon ja kun uudistukset tuodaan jatkuvasti trunkiin. Koska uudistuksien on määrä tulla jatkuvasti tuotantoon, vältytään myös integraatiohelvetiltä, jossa isoja uudistuksia mergetään vanhasta feature branchistä jo pitkälle uudistuneeseen pääbranchiin.
+
+**(d) Ketterien menetelmien arkkitehtuurisuunnittelun yhteydessä on usein käytössä termi walking skeleton. Kerro mistä on kyse?**
+
+* Arvostelu:
+  * 0.5p Määritelmä
+  * 0.5p Miten käytetään
+
+>Walking skeleton on järjestelmän minimaalisen end-to-end toiminnallisuuden toteuttava primitiivinen versio, jonka tehtävänä on yhdistää arkkitehtuurelliset komponentit toisiinsa mahdollisimman paljon lopullisen järjestelmän runkoa edustavalla tavalla. Toiminnallisuuden ei kuulukaan olla luotettavaa ja lopullista, primitiivisen luurangon ympärille ruvetaan sitten kasvattamaan lihaa, lopullista toiminnallisuutta.  
+
+>Walking skeletonia käytetään arkkitehtuurisena suunnannäyttäjänä järjestelmän rakennuksessa. Esimerkiksi ensimmäisessä sprintissä voi olla tavoite walking skeletonin luomisesta, minkä jälkeen lopullista toiminnallisuutta ruvetaan rakentamaan sen ympärille.
+ 
+
+**(e) Mitä tarkoittavat käsitteet kapselointi ja koheesio? Miten kerrosarkkitehtuuri pyrkii ilmentämään kapselointia ja koheesiota**
+
+* Arvostelu:
+  * 0.25p Kapseloinnin määritelmä
+  * 0.25p Koheesion määritelmä
+  * 0.5p Kerrosarkkitehtuuri käytännössä
+
+>Kapselointi ja koheesio ovat koodin laatuattribuutteja, joiden avulla voidaan tarkastella, onko tuotettu koodi laadukasta.  
+
+>Kapselointi tarkoittaa ohjelmoinnissa olion, algoritmien, olioiden luomistavan, käytettävän komponentin rakenteen tms piilottamista tämän käyttäjältä. Yksityiskohdat piilotetaan siis ulkopuolelle näkymättömäksi ja käyttö tapahtuu yksinkertaisten rajapintojen kautta. 
+
+>Koheesiolla tarkoitetaan sitä, kuinka pitkälle metodissa, luokassa tai komponentissa oleva ohjelmakoodi on keskittynyt tietyn toiminnallisuuden toteuttamiseen. Hyvänä asiana pidetään mahdollisimman korkeaa koheesion astetta. Koheesioon tulee siis pyrkiä kaikilla ohjelman tasoilla, metodeissa, luokissa, komponenteissa ja jopa muuttujissa (samaa muuttujaa ei saa uusiokäyttää eri asioiden tallentamiseen).
+
+
+>Kerrosarkkitehtuurissa kapseloidaan monimutkaisuus ja yksityiskohdat rajapintojen taakse. Tämän tähtäimenä on ylläpidettävyyden parantaminen ja kompleksisuuden hallinan helpottaminen. Kerrosten sisällä vallitseva korkea koheesio jättää komponentit löyhästi kytketyiksi.
+
 ## Tehtävä 4
 
 Tehtävä korjataan 31.12. mennessä.
