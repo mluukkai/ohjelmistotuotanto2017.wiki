@@ -188,7 +188,7 @@ Esimerkkivastaus:
 
 Tehtävän arvioi Matti Luukkainen. Omasta arvioinnista voi tarvittaessa kysyä [mluukkai@cs.helsinki.fi](mluukkai@cs.helsinki.fi) tai [telegrammissa](https://t.me/mluukkai).
 
-* Leanin yhteydessä puhutaan Just in time eli JIT -tuotannosta ja pull-systeemeistä. Selitä mitä käsitteillä tarkoitetaan ja mikä niiden etu on?
+**(a) Leanin yhteydessä puhutaan Just in time eli JIT -tuotannosta ja pull-systeemeistä. Selitä mitä käsitteillä tarkoitetaan ja mikä niiden etu on?**
 
 Tuotteita valmistetaan vasta tilauksesta. Yleisemmin: asioita tehdään vasta kun ne todella tarvtaan, eli joku tarve "vetää" toiminnan liikkeelle.
 
@@ -198,19 +198,19 @@ Etuja
 - voidaan reagoida muuttuviin tarpeisiin koska ei varastoa joka saatava myytyä
 - päätöksiä ei tehdä liian aikaisin vaan tarpeen vaatiessa, tällöin maksimaalinen määrä tietoa päätösten takana
 
-* Miten ketterässä ohjelmistotuotannossa sovelletaan JIT-tuotantoa ja pull-periaatetta? 
+**(b) Miten ketterässä ohjelmistotuotannossa sovelletaan JIT-tuotantoa ja pull-periaatetta?** 
 
 - Sprinteittäin etenevässä kehityksessä tiimi "vetää" storyja tuotantoon velositeettinsa verran
 - DEEP-backlog (erityisesti D eli detailed apropriately)
 - kanban ja wip-rajat
 - inkrementaalinen arkkitehtuuri
 
-* Mitä tarkoitetaan käsitteellä lean waste eli jäte?
+**(c) Mitä tarkoitetaan käsitteellä lean waste eli jäte?**
 
   - Arvolla tarkoitetaan niitä asioita ja työnteon vaiheita, mistä asiakas on valmis maksamaan, eli mitkä tuottavat asiakkaalle hyötyä
   - Jätteellä taas tarkoitetaan kaikkea tuotantoon liittyvää, mikä ei tuota asiakkaalle arvoa
   - lean tunnistaa 7 jätetyyppiä: Over-prodution, In-process inventory, extra processing, transportation, motion, waiting, defects
 
-* Mitä lean-jätteitä voi ilmetä ohjelmistotuotannossa?
+**(d) Mitä lean-jätteitä voi ilmetä ohjelmistotuotannossa?**
 
 Ylimääräiset featuret, työn alla oleva koodi, bugit, työskentely yhtä aikaa monen asian (storyn tai projektin) parissa, työskentelyprosessin edellyttämät odotukset, esim tuotantoonviennin suhteen
