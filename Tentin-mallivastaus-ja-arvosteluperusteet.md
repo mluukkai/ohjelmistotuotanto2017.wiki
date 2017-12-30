@@ -198,12 +198,16 @@ Etuja
 - voidaan reagoida muuttuviin tarpeisiin koska ei varastoa joka saatava myytyä
 - päätöksiä ei tehdä liian aikaisin vaan tarpeen vaatiessa, tällöin maksimaalinen määrä tietoa päätösten takana
 
+_0.5p määritelmästä ja 0.5p kahden edun mainitsemisesta_
+
 **(b) Miten ketterässä ohjelmistotuotannossa sovelletaan JIT-tuotantoa ja pull-periaatetta?** 
 
 - Sprinteittäin etenevässä kehityksessä tiimi "vetää" storyja tuotantoon velositeettinsa verran
 - DEEP-backlog (erityisesti D eli detailed apropriately)
-- kanban ja wip-rajat
+- kanban ja wip-rajat rajoittavat asioiden yhtäaikaista tekemistä
 - inkrementaalinen arkkitehtuuri
+
+_1p jos ainakin 2 sovellustapaa oli ilmaistu järkevällä tavalla_
 
 **(c) Mitä tarkoitetaan käsitteellä lean waste eli jäte?**
 
@@ -211,6 +215,12 @@ Etuja
   - Jätteellä taas tarkoitetaan kaikkea tuotantoon liittyvää, mikä ei tuota asiakkaalle arvoa
   - lean tunnistaa 7 jätetyyppiä: Over-prodution, In-process inventory, extra processing, transportation, motion, waiting, defects
 
+_1p vaadittiin siihen, että jätteellä viitataan nimenomaan asiakkaalle arvoa tuottavaan toimintaan_
+
 **(d) Mitä lean-jätteitä voi ilmetä ohjelmistotuotannossa?**
 
 Ylimääräiset featuret, työn alla oleva koodi, bugit, työskentely yhtä aikaa monen asian (storyn tai projektin) parissa, työskentelyprosessin edellyttämät odotukset, esim tuotantoonviennin suhteen
+
+_1p jos ainakin kolme perusteltua lean-jätettä oli mainittu_
+
+Kussakin kohdassa täysien pisteiden saaminen edellytti järkevän leanista lähtöisin olevan terminologin käyttöä.
