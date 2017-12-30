@@ -11,9 +11,9 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 **Kurssin opetusjärjestelyt ja arvosteluperusteet** on kuvattu tarkemmin [luennon 1 kalvoilta](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento1.pdf?raw=true)
 
 ## Ajankohtaista
-* [kokeen](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/web/koe181217.pdf?raw=true) tehtävien 1 ja 2 [pisteet](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/web/koe12.pdf?raw=true)
+* [koe](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/web/koe181217.pdf?raw=true) pisteet [täällä](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/web/koe-pisteet.pdf?raw=true)
   * [mallivastauksia ja arvosteluperusteita](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/Tentin-mallivastaus-ja-arvosteluperusteet)
-  * tehtävien 3 ja 4 arvostelu valmistuu vuoden 2017 viimeisten päivien aikana
+  * kurssin arvostelu tapahtuu muutaman päivän sisällä, todennäköisesti vuoden 2018 puolella
 * [viikon 6 QueryBuilder-tehtävän esimerkkivastaus ](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/web/querybuilder.md)
 * Luennon [10](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento10.pdf?raw=true) kalvojen loppupäässä ohjeita kokeeseen valmistautumiseen
 * [Esimerkkiratkaisuja viikon 5 refaktorointitehtäviin](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/web/refaktorointia.md)
