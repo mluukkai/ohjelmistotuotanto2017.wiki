@@ -11,11 +11,11 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 **Kurssin opetusjärjestelyt ja arvosteluperusteet** on kuvattu tarkemmin [luennon 1 kalvoilta](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento1.pdf?raw=true)
 
 ## Ajankohtaista
+* Luennon [10](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento10.pdf?raw=true) kalvojen loppupään ohjeet pätevät myös erillikokeisiin
 * Kurssin alustava tulos [valmiina](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/web/ohtu-tulos.pdf?raw=true)
   * [mallivastauksia ja arvosteluperusteita](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/Tentin-mallivastaus-ja-arvosteluperusteet)
-  * kurssin arvostelu tapahtuu muutaman päivän sisällä, todennäköisesti vuoden 2018 puolella
 * [viikon 6 QueryBuilder-tehtävän esimerkkivastaus ](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/web/querybuilder.md)
-* Luennon [10](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/kalvot/luento10.pdf?raw=true) kalvojen loppupäässä ohjeita kokeeseen valmistautumiseen
+
 * [Esimerkkiratkaisuja viikon 5 refaktorointitehtäviin](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/web/refaktorointia.md)
 * Kurssilla on [Telegram](https://telegram.org/) kanava [https://telegram.me/ohjelmistotuotanto](https://telegram.me/ohjelmistotuotanto)
   * [Telegram](https://telegram.org/) on whatsappin/messengerin tyylinen ilmainen keskustelufoorumisovellus jota on mahollista käyttää selaimella, mobiililaitteilla ja windows/linux/osx-clienteillä
