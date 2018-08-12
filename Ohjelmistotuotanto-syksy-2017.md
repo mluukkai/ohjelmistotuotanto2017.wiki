@@ -46,7 +46,7 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
   * Version control [http://jamesshore.com/Agile-Book/version_control.html](http://jamesshore.com/Agile-Book/version_control.html)
   * Ten minute build [http://jamesshore.com/Agile-Book/ten_minute_build.html](http://jamesshore.com/Agile-Book/ten_minute_build.html)
 
-### luento 2: ti 31.3. CK112 klo 12-14 
+### luento 2: ti 31.10. CK112 klo 12-14 
 
 * aiheina
   * ketterä/iteratiivinen ohjelmistoprosessi: scrum
