@@ -15,9 +15,6 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 * Kurssin alustava tulos [valmiina](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/web/ohtu-tulos.pdf?raw=true)
   * [mallivastauksia ja arvosteluperusteita](https://github.com/mluukkai/ohjelmistotuotanto2017/wiki/Tentin-mallivastaus-ja-arvosteluperusteet)
   * miniprojektin hyväksilukeneiden laskareista ja kokeesta saamien pisteiden summa on skaalattu kertomalla 4/3:lla
-* [viikon 6 QueryBuilder-tehtävän esimerkkivastaus ](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/web/querybuilder.md)
-
-* [Esimerkkiratkaisuja viikon 5 refaktorointitehtäviin](https://github.com/mluukkai/ohjelmistotuotanto2017/blob/master/web/refaktorointia.md)
 * Kurssilla on [Telegram](https://telegram.org/) kanava [https://telegram.me/ohjelmistotuotanto](https://telegram.me/ohjelmistotuotanto)
   * [Telegram](https://telegram.org/) on whatsappin/messengerin tyylinen ilmainen keskustelufoorumisovellus jota on mahollista käyttää selaimella, mobiililaitteilla ja windows/linux/osx-clienteillä
   *  **Huom:** kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä ja tälläisten kommenttien esittäjät poistetaan kanavalta
